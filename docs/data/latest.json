@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-27T19:56+00:00",
+ "run_at": "2026-11-28T18:43+00:00",
  "trip": {
   "name": "BUE ⇄ Washington — Mar/Abr 2027",
   "origin": [
@@ -32,20 +32,18 @@
    ]
   }
  },
- "requests": 31,
- "report": "Monitoreo activo para EZE/AEP 🔁 IAD/DCA/BWI. Mejor opción actual: $872 USD billete único (AA) (con equipaje).\n\n🟡 Semáforo: ATENTO — $872 está 25% sobre el precio de reserva ($700). Evento en curso: Black Friday / Cyber Monday EE.UU. — mirá promos de aerolíneas/agencias. Google: ida a $506, rango típico $370–$490 → precio alto.\nFaltan 65 días para la fecha límite de compra (2027-01-31).",
+ "requests": 22,
+ "report": "Monitoreo activo para EZE/AEP 🔁 IAD/DCA/BWI. Mejor opción actual: $694 USD billete único (AA) (con equipaje).\n\n🟢 Semáforo: COMPRAR — $694 ≤ precio de reserva $700 del período.\nFaltan 64 días para la fecha límite de compra (2027-01-31).",
  "buy": {
-  "color": "yellow",
-  "label": "ATENTO",
+  "color": "green",
+  "label": "COMPRAR",
   "reasons": [
-   "$872 está 25% sobre el precio de reserva ($700).",
-   "Evento en curso: Black Friday / Cyber Monday EE.UU. — mirá promos de aerolíneas/agencias.",
-   "Google: ida a $506, rango típico $370–$490 → precio alto."
+   "$694 ≤ precio de reserva $700 del período."
   ],
-  "price": 872.0,
+  "price": 694.0,
   "reserve": 700,
   "prev_min": 609.0,
-  "days_to_deadline": 65,
+  "days_to_deadline": 64,
   "deadline": "2027-01-31",
   "next_event": {
    "name": "Ofertas post-fiestas",
@@ -96,14 +94,10 @@
   "route": "EZE/AEP → IAD/DCA/BWI",
   "date": "2027-03-03",
   "current": 506,
-  "typical_low": 370,
+  "typical_low": 375,
   "typical_high": 490,
   "level": "alto",
   "history": [
-   {
-    "date": "2026-09-28",
-    "price": 451
-   },
    {
     "date": "2026-09-29",
     "price": 452
@@ -342,6 +336,10 @@
    },
    {
     "date": "2026-11-27",
+    "price": 504
+   },
+   {
+    "date": "2026-11-28",
     "price": 506
    }
   ]
@@ -361,35 +359,35 @@
     "days": 10
    },
    {
-    "dep": "2027-03-09",
-    "ret": "2027-03-19",
+    "dep": "2027-03-10",
+    "ret": "2027-03-20",
     "price": 694.0,
     "days": 10
    },
    {
     "dep": "2027-03-01",
-    "ret": "2027-03-13",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-04",
     "ret": "2027-03-16",
     "price": 694.0,
-    "days": 12
+    "days": 15
+   },
+   {
+    "dep": "2027-03-05",
+    "ret": "2027-03-20",
+    "price": 694.0,
+    "days": 15
    },
    {
     "dep": "2027-03-08",
-    "ret": "2027-03-20",
+    "ret": "2027-03-23",
     "price": 694.0,
-    "days": 12
+    "days": 15
    }
   ],
   "calendar": [
    {
     "dep": "2027-03-01",
     "ret": "2027-03-11",
-    "price": 705.0,
+    "price": 762.0,
     "days": 10
    },
    {
@@ -437,7 +435,7 @@
    {
     "dep": "2027-03-09",
     "ret": "2027-03-19",
-    "price": 694.0,
+    "price": 762.0,
     "days": 10
    },
    {
@@ -467,13 +465,13 @@
    {
     "dep": "2027-03-14",
     "ret": "2027-03-24",
-    "price": 851.0,
+    "price": 870.0,
     "days": 10
    },
    {
     "dep": "2027-03-15",
     "ret": "2027-03-25",
-    "price": 877.0,
+    "price": 762.0,
     "days": 10
    },
    {
@@ -497,31 +495,31 @@
    {
     "dep": "2027-03-19",
     "ret": "2027-03-29",
-    "price": 960.0,
+    "price": 1057.0,
     "days": 10
    },
    {
     "dep": "2027-03-20",
     "ret": "2027-03-30",
-    "price": 1533.0,
+    "price": 1489.0,
     "days": 10
    },
    {
     "dep": "2027-03-21",
     "ret": "2027-03-31",
-    "price": 1079.0,
+    "price": 1291.0,
     "days": 10
    },
    {
     "dep": "2027-03-22",
     "ret": "2027-04-01",
-    "price": 851.0,
+    "price": 856.0,
     "days": 10
    },
    {
     "dep": "2027-03-23",
     "ret": "2027-04-02",
-    "price": 943.0,
+    "price": 948.0,
     "days": 10
    },
    {
@@ -539,7 +537,7 @@
    {
     "dep": "2027-03-26",
     "ret": "2027-04-05",
-    "price": 877.0,
+    "price": 906.0,
     "days": 10
    },
    {
@@ -551,13 +549,13 @@
    {
     "dep": "2027-03-28",
     "ret": "2027-04-07",
-    "price": 877.0,
+    "price": 906.0,
     "days": 10
    },
    {
     "dep": "2027-03-29",
     "ret": "2027-04-08",
-    "price": 705.0,
+    "price": 762.0,
     "days": 10
    },
    {
@@ -569,25 +567,25 @@
    {
     "dep": "2027-03-31",
     "ret": "2027-04-10",
-    "price": 705.0,
+    "price": 762.0,
     "days": 10
    },
    {
     "dep": "2027-04-01",
     "ret": "2027-04-11",
-    "price": 705.0,
+    "price": 762.0,
     "days": 10
    },
    {
     "dep": "2027-04-02",
     "ret": "2027-04-12",
-    "price": 851.0,
+    "price": 856.0,
     "days": 10
    },
    {
     "dep": "2027-04-03",
     "ret": "2027-04-13",
-    "price": 877.0,
+    "price": 906.0,
     "days": 10
    },
    {
@@ -599,7 +597,7 @@
    {
     "dep": "2027-04-05",
     "ret": "2027-04-15",
-    "price": 872.0,
+    "price": 856.0,
     "days": 10
    },
    {
@@ -617,31 +615,31 @@
    {
     "dep": "2027-04-08",
     "ret": "2027-04-18",
-    "price": 705.0,
+    "price": 762.0,
     "days": 10
    },
    {
     "dep": "2027-04-09",
     "ret": "2027-04-19",
-    "price": 872.0,
+    "price": 856.0,
     "days": 10
    },
    {
     "dep": "2027-04-10",
     "ret": "2027-04-20",
-    "price": 877.0,
+    "price": 906.0,
     "days": 10
    },
    {
     "dep": "2027-04-11",
     "ret": "2027-04-21",
-    "price": 872.0,
+    "price": 856.0,
     "days": 10
    },
    {
     "dep": "2027-04-12",
     "ret": "2027-04-22",
-    "price": 705.0,
+    "price": 762.0,
     "days": 10
    },
    {
@@ -653,37 +651,37 @@
    {
     "dep": "2027-04-14",
     "ret": "2027-04-24",
-    "price": 705.0,
+    "price": 762.0,
     "days": 10
    },
    {
     "dep": "2027-04-15",
     "ret": "2027-04-25",
-    "price": 705.0,
+    "price": 762.0,
     "days": 10
    },
    {
     "dep": "2027-04-16",
     "ret": "2027-04-26",
-    "price": 851.0,
+    "price": 856.0,
     "days": 10
    },
    {
     "dep": "2027-04-17",
     "ret": "2027-04-27",
-    "price": 705.0,
+    "price": 762.0,
     "days": 10
    },
    {
     "dep": "2027-04-18",
     "ret": "2027-04-28",
-    "price": 851.0,
+    "price": 856.0,
     "days": 10
    },
    {
     "dep": "2027-04-19",
     "ret": "2027-04-29",
-    "price": 705.0,
+    "price": 762.0,
     "days": 10
    },
    {
@@ -695,37 +693,37 @@
    {
     "dep": "2027-04-21",
     "ret": "2027-05-01",
-    "price": 943.0,
+    "price": 1039.0,
     "days": 10
    },
    {
     "dep": "2027-04-22",
     "ret": "2027-05-02",
-    "price": 705.0,
+    "price": 762.0,
     "days": 10
    },
    {
     "dep": "2027-04-23",
     "ret": "2027-05-03",
-    "price": 851.0,
+    "price": 856.0,
     "days": 10
    },
    {
     "dep": "2027-04-24",
     "ret": "2027-05-04",
-    "price": 877.0,
+    "price": 906.0,
     "days": 10
    },
    {
     "dep": "2027-04-25",
     "ret": "2027-05-05",
-    "price": 883.0,
+    "price": 872.0,
     "days": 10
    },
    {
     "dep": "2027-04-26",
     "ret": "2027-05-06",
-    "price": 851.0,
+    "price": 856.0,
     "days": 10
    },
    {
@@ -737,386 +735,20 @@
    {
     "dep": "2027-04-28",
     "ret": "2027-05-08",
-    "price": 943.0,
+    "price": 906.0,
     "days": 10
    },
    {
     "dep": "2027-04-29",
     "ret": "2027-05-09",
-    "price": 705.0,
+    "price": 762.0,
     "days": 10
    },
    {
     "dep": "2027-04-30",
     "ret": "2027-05-10",
-    "price": 851.0,
+    "price": 856.0,
     "days": 10
-   },
-   {
-    "dep": "2027-03-01",
-    "ret": "2027-03-13",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-02",
-    "ret": "2027-03-14",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-03",
-    "ret": "2027-03-15",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-04",
-    "ret": "2027-03-16",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-05",
-    "ret": "2027-03-17",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-06",
-    "ret": "2027-03-18",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-07",
-    "ret": "2027-03-19",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-08",
-    "ret": "2027-03-20",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-09",
-    "ret": "2027-03-21",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-10",
-    "ret": "2027-03-22",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-11",
-    "ret": "2027-03-23",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-12",
-    "ret": "2027-03-24",
-    "price": 747.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-13",
-    "ret": "2027-03-25",
-    "price": 897.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-14",
-    "ret": "2027-03-26",
-    "price": 1030.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-15",
-    "ret": "2027-03-27",
-    "price": 912.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-16",
-    "ret": "2027-03-28",
-    "price": 811.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-17",
-    "ret": "2027-03-29",
-    "price": 811.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-18",
-    "ret": "2027-03-30",
-    "price": 851.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-19",
-    "ret": "2027-03-31",
-    "price": 1007.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-20",
-    "ret": "2027-04-01",
-    "price": 1423.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-21",
-    "ret": "2027-04-02",
-    "price": 1141.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-22",
-    "ret": "2027-04-03",
-    "price": 1047.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-23",
-    "ret": "2027-04-04",
-    "price": 890.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-24",
-    "ret": "2027-04-05",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-25",
-    "ret": "2027-04-06",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-26",
-    "ret": "2027-04-07",
-    "price": 872.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-27",
-    "ret": "2027-04-08",
-    "price": 1106.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-28",
-    "ret": "2027-04-09",
-    "price": 877.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-29",
-    "ret": "2027-04-10",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-30",
-    "ret": "2027-04-11",
-    "price": 872.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-03-31",
-    "ret": "2027-04-12",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-01",
-    "ret": "2027-04-13",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-02",
-    "ret": "2027-04-14",
-    "price": 851.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-03",
-    "ret": "2027-04-15",
-    "price": 943.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-04",
-    "ret": "2027-04-16",
-    "price": 942.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-05",
-    "ret": "2027-04-17",
-    "price": 877.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-06",
-    "ret": "2027-04-18",
-    "price": 851.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-07",
-    "ret": "2027-04-19",
-    "price": 694.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-08",
-    "ret": "2027-04-20",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-09",
-    "ret": "2027-04-21",
-    "price": 872.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-10",
-    "ret": "2027-04-22",
-    "price": 877.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-11",
-    "ret": "2027-04-23",
-    "price": 872.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-12",
-    "ret": "2027-04-24",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-13",
-    "ret": "2027-04-25",
-    "price": 851.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-14",
-    "ret": "2027-04-26",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-15",
-    "ret": "2027-04-27",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-16",
-    "ret": "2027-04-28",
-    "price": 851.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-17",
-    "ret": "2027-04-29",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-18",
-    "ret": "2027-04-30",
-    "price": 872.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-19",
-    "ret": "2027-05-01",
-    "price": 943.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-20",
-    "ret": "2027-05-02",
-    "price": 877.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-21",
-    "ret": "2027-05-03",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-22",
-    "ret": "2027-05-04",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-23",
-    "ret": "2027-05-05",
-    "price": 851.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-24",
-    "ret": "2027-05-06",
-    "price": 943.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-25",
-    "ret": "2027-05-07",
-    "price": 942.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-26",
-    "ret": "2027-05-08",
-    "price": 943.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-27",
-    "ret": "2027-05-09",
-    "price": 872.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-28",
-    "ret": "2027-05-10",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-29",
-    "ret": "2027-05-11",
-    "price": 705.0,
-    "days": 12
-   },
-   {
-    "dep": "2027-04-30",
-    "ret": "2027-05-12",
-    "price": 851.0,
-    "days": 12
    },
    {
     "dep": "2027-03-01",
@@ -1139,7 +771,7 @@
    {
     "dep": "2027-03-04",
     "ret": "2027-03-19",
-    "price": 694.0,
+    "price": 762.0,
     "days": 15
    },
    {
@@ -1205,19 +837,19 @@
    {
     "dep": "2027-03-15",
     "ret": "2027-03-30",
-    "price": 851.0,
+    "price": 856.0,
     "days": 15
    },
    {
     "dep": "2027-03-16",
     "ret": "2027-03-31",
-    "price": 851.0,
+    "price": 856.0,
     "days": 15
    },
    {
     "dep": "2027-03-17",
     "ret": "2027-04-01",
-    "price": 851.0,
+    "price": 856.0,
     "days": 15
    },
    {
@@ -1229,31 +861,31 @@
    {
     "dep": "2027-03-19",
     "ret": "2027-04-03",
-    "price": 1309.0,
+    "price": 1154.0,
     "days": 15
    },
    {
     "dep": "2027-03-20",
     "ret": "2027-04-04",
-    "price": 1398.0,
+    "price": 1466.0,
     "days": 15
    },
    {
     "dep": "2027-03-21",
     "ret": "2027-04-05",
-    "price": 1027.0,
+    "price": 1031.0,
     "days": 15
    },
    {
     "dep": "2027-03-22",
     "ret": "2027-04-06",
-    "price": 895.0,
+    "price": 901.0,
     "days": 15
    },
    {
     "dep": "2027-03-23",
     "ret": "2027-04-07",
-    "price": 877.0,
+    "price": 856.0,
     "days": 15
    },
    {
@@ -1271,25 +903,25 @@
    {
     "dep": "2027-03-26",
     "ret": "2027-04-10",
-    "price": 877.0,
+    "price": 947.0,
     "days": 15
    },
    {
     "dep": "2027-03-27",
     "ret": "2027-04-11",
-    "price": 1281.0,
+    "price": 1291.0,
     "days": 15
    },
    {
     "dep": "2027-03-28",
     "ret": "2027-04-12",
-    "price": 877.0,
+    "price": 906.0,
     "days": 15
    },
    {
     "dep": "2027-03-29",
     "ret": "2027-04-13",
-    "price": 705.0,
+    "price": 762.0,
     "days": 15
    },
    {
@@ -1301,25 +933,25 @@
    {
     "dep": "2027-03-31",
     "ret": "2027-04-15",
-    "price": 851.0,
+    "price": 856.0,
     "days": 15
    },
    {
     "dep": "2027-04-01",
     "ret": "2027-04-16",
-    "price": 705.0,
+    "price": 762.0,
     "days": 15
    },
    {
     "dep": "2027-04-02",
     "ret": "2027-04-17",
-    "price": 943.0,
+    "price": 948.0,
     "days": 15
    },
    {
     "dep": "2027-04-03",
     "ret": "2027-04-18",
-    "price": 877.0,
+    "price": 906.0,
     "days": 15
    },
    {
@@ -1331,13 +963,13 @@
    {
     "dep": "2027-04-05",
     "ret": "2027-04-20",
-    "price": 705.0,
+    "price": 762.0,
     "days": 15
    },
    {
     "dep": "2027-04-06",
     "ret": "2027-04-21",
-    "price": 851.0,
+    "price": 856.0,
     "days": 15
    },
    {
@@ -1349,43 +981,43 @@
    {
     "dep": "2027-04-08",
     "ret": "2027-04-23",
-    "price": 705.0,
+    "price": 762.0,
     "days": 15
    },
    {
     "dep": "2027-04-09",
     "ret": "2027-04-24",
-    "price": 1048.0,
+    "price": 947.0,
     "days": 15
    },
    {
     "dep": "2027-04-10",
     "ret": "2027-04-25",
-    "price": 877.0,
+    "price": 906.0,
     "days": 15
    },
    {
     "dep": "2027-04-11",
     "ret": "2027-04-26",
-    "price": 851.0,
+    "price": 856.0,
     "days": 15
    },
    {
     "dep": "2027-04-12",
     "ret": "2027-04-27",
-    "price": 705.0,
+    "price": 762.0,
     "days": 15
    },
    {
     "dep": "2027-04-13",
     "ret": "2027-04-28",
-    "price": 851.0,
+    "price": 856.0,
     "days": 15
    },
    {
     "dep": "2027-04-14",
     "ret": "2027-04-29",
-    "price": 705.0,
+    "price": 762.0,
     "days": 15
    },
    {
@@ -1397,95 +1029,343 @@
    {
     "dep": "2027-04-16",
     "ret": "2027-05-01",
-    "price": 1052.0,
+    "price": 1058.0,
     "days": 15
    },
    {
     "dep": "2027-04-17",
     "ret": "2027-05-02",
-    "price": 705.0,
+    "price": 762.0,
     "days": 15
    },
    {
     "dep": "2027-04-18",
     "ret": "2027-05-03",
-    "price": 851.0,
+    "price": 856.0,
     "days": 15
    },
    {
     "dep": "2027-04-19",
     "ret": "2027-05-04",
-    "price": 705.0,
+    "price": 762.0,
     "days": 15
    },
    {
     "dep": "2027-04-20",
     "ret": "2027-05-05",
-    "price": 851.0,
+    "price": 856.0,
     "days": 15
    },
    {
     "dep": "2027-04-21",
     "ret": "2027-05-06",
-    "price": 851.0,
+    "price": 856.0,
     "days": 15
    },
    {
     "dep": "2027-04-22",
     "ret": "2027-05-07",
-    "price": 705.0,
+    "price": 762.0,
     "days": 15
    },
    {
     "dep": "2027-04-23",
     "ret": "2027-05-08",
-    "price": 1033.0,
+    "price": 1039.0,
     "days": 15
    },
    {
     "dep": "2027-04-24",
     "ret": "2027-05-09",
-    "price": 877.0,
+    "price": 906.0,
     "days": 15
    },
    {
     "dep": "2027-04-25",
     "ret": "2027-05-10",
-    "price": 942.0,
+    "price": 872.0,
     "days": 15
    },
    {
     "dep": "2027-04-26",
     "ret": "2027-05-11",
-    "price": 705.0,
+    "price": 762.0,
     "days": 15
    },
    {
     "dep": "2027-04-27",
     "ret": "2027-05-12",
-    "price": 851.0,
+    "price": 856.0,
     "days": 15
    },
    {
     "dep": "2027-04-28",
     "ret": "2027-05-13",
-    "price": 851.0,
+    "price": 856.0,
     "days": 15
    },
    {
     "dep": "2027-04-29",
     "ret": "2027-05-14",
-    "price": 877.0,
+    "price": 906.0,
     "days": 15
    },
    {
     "dep": "2027-04-30",
     "ret": "2027-05-15",
-    "price": 1176.0,
+    "price": 1182.0,
     "days": 15
    }
   ],
   "options": [
+   {
+    "type": "single",
+    "dep": "2027-03-01",
+    "ret": "2027-03-16",
+    "price": 694.0,
+    "out": {
+     "legs": [
+      {
+       "airline": "AA",
+       "flight": "AA982",
+       "from": "EZE",
+       "to": "MIA",
+       "dep": "2027-03-01T10:10",
+       "arr": "2027-03-01T17:35"
+      },
+      {
+       "airline": "AA",
+       "flight": "AA2362",
+       "from": "MIA",
+       "to": "DCA",
+       "dep": "2027-03-01T19:45",
+       "arr": "2027-03-01T22:31"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 861,
+     "layovers_min": [
+      130
+     ],
+     "self_transfer": false
+    },
+    "back": {
+     "legs": [
+      {
+       "airline": "AA",
+       "flight": "AA939",
+       "from": "DCA",
+       "to": "MIA",
+       "dep": "2027-03-16T11:20",
+       "arr": "2027-03-16T14:08"
+      },
+      {
+       "airline": "AA",
+       "flight": "AA931",
+       "from": "MIA",
+       "to": "EZE",
+       "dep": "2027-03-16T20:30",
+       "arr": "2027-03-17T06:50"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 1110,
+     "layovers_min": [
+      382
+     ],
+     "self_transfer": false
+    },
+    "calendar_price": 694.0,
+    "links": [
+     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-01+returning+2027-03-16&curr=USD"
+    ]
+   },
+   {
+    "type": "single",
+    "dep": "2027-03-08",
+    "ret": "2027-03-23",
+    "price": 694.0,
+    "out": {
+     "legs": [
+      {
+       "airline": "AA",
+       "flight": "AA954",
+       "from": "EZE",
+       "to": "JFK",
+       "dep": "2027-03-08T20:40",
+       "arr": "2027-03-09T05:35"
+      },
+      {
+       "airline": "AA",
+       "flight": "AA4527",
+       "from": "LGA",
+       "to": "DCA",
+       "dep": "2027-03-09T09:40",
+       "arr": "2027-03-09T11:17"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 997,
+     "layovers_min": [
+      245
+     ],
+     "self_transfer": false
+    },
+    "back": {
+     "legs": [
+      {
+       "airline": "AA",
+       "flight": "AA2055",
+       "from": "DCA",
+       "to": "MIA",
+       "dep": "2027-03-23T14:59",
+       "arr": "2027-03-23T17:52"
+      },
+      {
+       "airline": "AA",
+       "flight": "AA931",
+       "from": "MIA",
+       "to": "EZE",
+       "dep": "2027-03-23T20:30",
+       "arr": "2027-03-24T06:50"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 891,
+     "layovers_min": [
+      158
+     ],
+     "self_transfer": false
+    },
+    "calendar_price": 694.0,
+    "links": [
+     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-08+returning+2027-03-23&curr=USD"
+    ]
+   },
+   {
+    "type": "single",
+    "dep": "2027-03-10",
+    "ret": "2027-03-20",
+    "price": 762.0,
+    "out": {
+     "legs": [
+      {
+       "airline": "DL",
+       "flight": "DL114",
+       "from": "EZE",
+       "to": "JFK",
+       "dep": "2027-03-10T20:05",
+       "arr": "2027-03-11T05:00"
+      },
+      {
+       "airline": "DL",
+       "flight": "DL5699",
+       "from": "JFK",
+       "to": "DCA",
+       "dep": "2027-03-11T08:45",
+       "arr": "2027-03-11T10:16"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 971,
+     "layovers_min": [
+      225
+     ],
+     "self_transfer": false
+    },
+    "back": {
+     "legs": [
+      {
+       "airline": "DL",
+       "flight": "DL5713",
+       "from": "DCA",
+       "to": "JFK",
+       "dep": "2027-03-20T17:05",
+       "arr": "2027-03-20T18:39"
+      },
+      {
+       "airline": "DL",
+       "flight": "DL115",
+       "from": "JFK",
+       "to": "EZE",
+       "dep": "2027-03-20T23:10",
+       "arr": "2027-03-21T10:55"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 1010,
+     "layovers_min": [
+      271
+     ],
+     "self_transfer": false
+    },
+    "calendar_price": 694.0,
+    "links": [
+     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-10+returning+2027-03-20&curr=USD"
+    ]
+   },
+   {
+    "type": "single",
+    "dep": "2027-03-05",
+    "ret": "2027-03-20",
+    "price": 762.0,
+    "out": {
+     "legs": [
+      {
+       "airline": "DL",
+       "flight": "DL110",
+       "from": "EZE",
+       "to": "ATL",
+       "dep": "2027-03-05T21:30",
+       "arr": "2027-03-06T05:47"
+      },
+      {
+       "airline": "DL",
+       "flight": "DL971",
+       "from": "ATL",
+       "to": "DCA",
+       "dep": "2027-03-06T08:40",
+       "arr": "2027-03-06T10:27"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 897,
+     "layovers_min": [
+      173
+     ],
+     "self_transfer": false
+    },
+    "back": {
+     "legs": [
+      {
+       "airline": "DL",
+       "flight": "DL5713",
+       "from": "DCA",
+       "to": "JFK",
+       "dep": "2027-03-20T17:05",
+       "arr": "2027-03-20T18:39"
+      },
+      {
+       "airline": "DL",
+       "flight": "DL115",
+       "from": "JFK",
+       "to": "EZE",
+       "dep": "2027-03-20T23:10",
+       "arr": "2027-03-21T10:55"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 1010,
+     "layovers_min": [
+      271
+     ],
+     "self_transfer": false
+    },
+    "calendar_price": 694.0,
+    "links": [
+     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-05+returning+2027-03-20&curr=USD"
+    ]
+   },
    {
     "type": "single",
     "dep": "2027-03-03",
@@ -1503,17 +1383,17 @@
       },
       {
        "airline": "AA",
-       "flight": "AA2648",
+       "flight": "AA2362",
        "from": "MIA",
        "to": "DCA",
-       "dep": "2027-03-03T21:01",
-       "arr": "2027-03-03T23:47"
+       "dep": "2027-03-03T19:45",
+       "arr": "2027-03-03T22:31"
       }
      ],
      "stops": 1,
-     "duration_min": 937,
+     "duration_min": 861,
      "layovers_min": [
-      206
+      130
      ],
      "self_transfer": false
     },
@@ -1547,20 +1427,78 @@
     "links": [
      "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-03+returning+2027-03-13&curr=USD"
     ]
+   },
+   {
+    "type": "single",
+    "dep": "2027-03-06",
+    "ret": "2027-03-16",
+    "price": 1049.0,
+    "out": {
+     "legs": [
+      {
+       "airline": "AA",
+       "flight": "AA996",
+       "from": "EZE",
+       "to": "DFW",
+       "dep": "2027-03-06T22:20",
+       "arr": "2027-03-07T06:25"
+      },
+      {
+       "airline": "AA",
+       "flight": "AA2414",
+       "from": "DFW",
+       "to": "IAD",
+       "dep": "2027-03-07T13:10",
+       "arr": "2027-03-07T17:03"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 1243,
+     "layovers_min": [
+      405
+     ],
+     "self_transfer": false
+    },
+    "back": {
+     "legs": [
+      {
+       "airline": "AA",
+       "flight": "AA3259",
+       "from": "IAD",
+       "to": "DFW",
+       "dep": "2027-03-16T12:23",
+       "arr": "2027-03-16T15:00"
+      },
+      {
+       "airline": "AA",
+       "flight": "AA997",
+       "from": "DFW",
+       "to": "EZE",
+       "dep": "2027-03-16T19:00",
+       "arr": "2027-03-17T07:25"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 1082,
+     "layovers_min": [
+      240
+     ],
+     "self_transfer": false
+    },
+    "calendar_price": 694.0,
+    "links": [
+     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-06+returning+2027-03-16&curr=USD"
+    ]
    }
   ],
   "insight": {
    "route": "EZE/AEP → IAD/DCA/BWI",
    "date": "2027-03-03",
    "current": 506,
-   "typical_low": 370,
+   "typical_low": 375,
    "typical_high": 490,
    "level": "alto",
    "history": [
-    {
-     "date": "2026-09-28",
-     "price": 451
-    },
     {
      "date": "2026-09-29",
      "price": 452
@@ -1799,6 +1737,10 @@
     },
     {
      "date": "2026-11-27",
+     "price": 504
+    },
+    {
+     "date": "2026-11-28",
      "price": 506
     }
    ]
@@ -1810,9 +1752,9 @@
  },
  "best_single": {
   "type": "single",
-  "dep": "2027-03-03",
-  "ret": "2027-03-13",
-  "price": 872.0,
+  "dep": "2027-03-01",
+  "ret": "2027-03-16",
+  "price": 694.0,
   "out": {
    "legs": [
     {
@@ -1820,22 +1762,22 @@
      "flight": "AA982",
      "from": "EZE",
      "to": "MIA",
-     "dep": "2027-03-03T10:10",
-     "arr": "2027-03-03T17:35"
+     "dep": "2027-03-01T10:10",
+     "arr": "2027-03-01T17:35"
     },
     {
      "airline": "AA",
-     "flight": "AA2648",
+     "flight": "AA2362",
      "from": "MIA",
      "to": "DCA",
-     "dep": "2027-03-03T21:01",
-     "arr": "2027-03-03T23:47"
+     "dep": "2027-03-01T19:45",
+     "arr": "2027-03-01T22:31"
     }
    ],
    "stops": 1,
-   "duration_min": 937,
+   "duration_min": 861,
    "layovers_min": [
-    206
+    130
    ],
    "self_transfer": false
   },
@@ -1843,31 +1785,31 @@
    "legs": [
     {
      "airline": "AA",
-     "flight": "AA3181",
+     "flight": "AA939",
      "from": "DCA",
      "to": "MIA",
-     "dep": "2027-03-13T13:30",
-     "arr": "2027-03-13T16:23"
+     "dep": "2027-03-16T11:20",
+     "arr": "2027-03-16T14:08"
     },
     {
      "airline": "AA",
-     "flight": "AA907",
+     "flight": "AA931",
      "from": "MIA",
      "to": "EZE",
-     "dep": "2027-03-13T22:05",
-     "arr": "2027-03-14T09:15"
+     "dep": "2027-03-16T20:30",
+     "arr": "2027-03-17T06:50"
     }
    ],
    "stops": 1,
-   "duration_min": 1065,
+   "duration_min": 1110,
    "layovers_min": [
-    342
+    382
    ],
    "self_transfer": false
   },
   "calendar_price": 694.0,
   "links": [
-   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-03+returning+2027-03-13&curr=USD"
+   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-01+returning+2027-03-16&curr=USD"
   ]
  },
  "best_split": null,
@@ -1875,9 +1817,9 @@
  "split_threshold": 150,
  "winner": {
   "type": "single",
-  "dep": "2027-03-03",
-  "ret": "2027-03-13",
-  "price": 872.0,
+  "dep": "2027-03-01",
+  "ret": "2027-03-16",
+  "price": 694.0,
   "out": {
    "legs": [
     {
@@ -1885,22 +1827,22 @@
      "flight": "AA982",
      "from": "EZE",
      "to": "MIA",
-     "dep": "2027-03-03T10:10",
-     "arr": "2027-03-03T17:35"
+     "dep": "2027-03-01T10:10",
+     "arr": "2027-03-01T17:35"
     },
     {
      "airline": "AA",
-     "flight": "AA2648",
+     "flight": "AA2362",
      "from": "MIA",
      "to": "DCA",
-     "dep": "2027-03-03T21:01",
-     "arr": "2027-03-03T23:47"
+     "dep": "2027-03-01T19:45",
+     "arr": "2027-03-01T22:31"
     }
    ],
    "stops": 1,
-   "duration_min": 937,
+   "duration_min": 861,
    "layovers_min": [
-    206
+    130
    ],
    "self_transfer": false
   },
@@ -1908,31 +1850,31 @@
    "legs": [
     {
      "airline": "AA",
-     "flight": "AA3181",
+     "flight": "AA939",
      "from": "DCA",
      "to": "MIA",
-     "dep": "2027-03-13T13:30",
-     "arr": "2027-03-13T16:23"
+     "dep": "2027-03-16T11:20",
+     "arr": "2027-03-16T14:08"
     },
     {
      "airline": "AA",
-     "flight": "AA907",
+     "flight": "AA931",
      "from": "MIA",
      "to": "EZE",
-     "dep": "2027-03-13T22:05",
-     "arr": "2027-03-14T09:15"
+     "dep": "2027-03-16T20:30",
+     "arr": "2027-03-17T06:50"
     }
    ],
    "stops": 1,
-   "duration_min": 1065,
+   "duration_min": 1110,
    "layovers_min": [
-    342
+    382
    ],
    "self_transfer": false
   },
   "calendar_price": 694.0,
   "links": [
-   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-03+returning+2027-03-13&curr=USD"
+   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-01+returning+2027-03-16&curr=USD"
   ]
  }
 }
