@@ -25,17 +25,23 @@ def _hours(a, b):
     return (_dt(b) - _dt(a)).total_seconds() / 3600
 
 
-def best_date_pairs(src, orig, dest, window, durations, max_stops, k, min_gap_days=3):
+def best_date_pairs(src, orig, dest, window, durations, max_stops, k, min_gap_days=3, ret_window=None):
     """Top-k combinaciones (salida, regreso) más baratas sumando todas las duraciones.
     Ojo: el calendario de Google NO respeta el filtro de escalas largas/cortas, así que
     su precio es un "desde"; la regla de escala se aplica después, en el detalle.
     Como muchas fechas empatan en precio, se eligen fechas separadas ≥ min_gap_days
     para no gastar las k búsquedas en días consecutivos.
+    Si hay ret_window, solo se aceptan vueltas dentro de esa ventana (fechas casi fijas:
+    ahí no se separan las fechas, porque las combinaciones válidas son pocas).
     Devuelve (top_k, calendario_completo)."""
     pairs = []
     for d in durations:
         for p in src.calendar_rt(orig, dest, window, d, max_stops):
+            if ret_window and not (ret_window[0] <= p["ret"] <= ret_window[1]):
+                continue
             pairs.append({**p, "days": d})
+    if ret_window:
+        min_gap_days = 0
     picked = []
     for p in sorted(pairs, key=lambda p: p["price"]):
         dep = date.fromisoformat(p["dep"])
@@ -53,7 +59,7 @@ def hunt_single(src, cfg):
     t, st = cfg["trip"], cfg["single_ticket"]
     pairs, calendar = best_date_pairs(
         src, t["origin"], t["destination"], t["departure_window"], t["durations"],
-        st["max_stops"], cfg["search"]["top_date_pairs"],
+        st["max_stops"], cfg["search"]["top_date_pairs"], ret_window=t.get("return_window"),
     )
     log.info("Billete único — fechas candidatas: %s", pairs)
     # Termómetro de Google: se pide ACÁ, con pocas búsquedas hechas. Al final de la corrida
@@ -117,7 +123,7 @@ def hunt_hub(src, cfg, hub, hub_airports):
     t = cfg["trip"]
     pairs, _ = best_date_pairs(
         src, t["origin"], hub_airports, t["departure_window"], t["durations"],
-        0, cfg["search"]["top_date_pairs_per_hub"],
+        0, cfg["search"]["top_date_pairs_per_hub"], ret_window=t.get("return_window"),
     )
     if not pairs:
         log.info("Hub %s: sin vuelos directos desde el origen", hub)
