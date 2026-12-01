@@ -55,7 +55,7 @@ def best_date_pairs(src, orig, dest, window, durations, max_stops, k, min_gap_da
 
 # ---------------------------------------------------------------- billete único
 
-def hunt_single(src, cfg):
+def hunt_single(src, cfg, with_insight=True):
     t, st = cfg["trip"], cfg["single_ticket"]
     pairs, calendar = best_date_pairs(
         src, t["origin"], t["destination"], t["departure_window"], t["durations"],
@@ -64,7 +64,7 @@ def hunt_single(src, cfg):
     log.info("Billete único — fechas candidatas: %s", pairs)
     # Termómetro de Google: se pide ACÁ, con pocas búsquedas hechas. Al final de la corrida
     # (tras ~110 búsquedas) Google lo rechaza siempre desde los servidores de GitHub.
-    insight = src.price_insight(t["origin"], t["destination"], pairs[0]["dep"]) if pairs else None
+    insight = src.price_insight(t["origin"], t["destination"], pairs[0]["dep"]) if pairs and with_insight else None
     log.info("Price insight: %s", insight and {k: v for k, v in insight.items() if k != "history"})
     options = []
     for p in pairs:
@@ -79,6 +79,29 @@ def hunt_single(src, cfg):
                             "calendar_price": p["price"]})
     options.sort(key=lambda o: o["price"])
     return {"date_pairs": pairs, "calendar": calendar, "options": options, "insight": insight}
+
+
+# ---------------------------------------------------------------- destinos alternativos
+
+def hunt_alternatives(src, cfg):
+    """Billete único a otra ciudad + traslado terrestre (ej. Nueva York + tren a Washington).
+    Mismas fechas y reglas de escala que el destino principal; al precio se le suma
+    el costo del traslado (ida y vuelta) definido en config."""
+    out = []
+    for name, alt in (cfg["trip"].get("alternatives") or {}).items():
+        alt_cfg = {**cfg, "trip": {**cfg["trip"], "destination": alt["airports"]}}
+        res = hunt_single(src, alt_cfg, with_insight=False)
+        if not res["options"]:
+            log.info("Alternativa %s: sin opciones", name)
+            continue
+        best = res["options"][0]
+        total = round(best["price"] + alt["ground_usd"], 2)
+        log.info("Alternativa %s: vuelo %s + traslado %s = %s", name, best["price"], alt["ground_usd"], total)
+        out.append({**best, "type": "alt", "alt": name, "flight_price": best["price"],
+                    "ground_usd": alt["ground_usd"], "ground_label": alt.get("ground_label", "traslado"),
+                    "price": total})
+    out.sort(key=lambda o: o["price"])
+    return out
 
 
 # ---------------------------------------------------------------- ruta combinada
@@ -192,9 +215,11 @@ def run(src, cfg):
         return {"single": single, "split": [], "hub_status": {}, "best_single": None,
                 "best_split": None, "split_saving": None, "split_threshold": cfg["split"]["min_saving_usd"],
                 "winner": None}
+    alts = hunt_alternatives(src, cfg)
     split, hub_status = hunt_split(src, cfg)
     best_single = single["options"][0] if single["options"] else None
     best_split = split[0] if split else None
+    best_alt = alts[0] if alts else None
 
     threshold = cfg["split"]["min_saving_usd"]
     saving = None
@@ -205,8 +230,13 @@ def run(src, cfg):
             winner = best_split
     elif best_split:
         winner = best_split
+    # Destino alternativo (ej. Nueva York + tren): gana si su total ya con el traslado es menor.
+    if best_alt and (winner is None or best_alt["price"] < winner["price"]):
+        winner = best_alt
 
     return {
+        "alternatives": alts,
+        "best_alt": best_alt,
         "single": single,
         "split": split,
         "hub_status": hub_status,

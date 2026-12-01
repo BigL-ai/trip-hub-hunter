@@ -146,7 +146,8 @@ function itinCard(title, o){
   const outLegs = o.out.legs, backLegs = o.back.legs;
   const outHtml = o.type==="split" ? legsHtml(outLegs.slice(0,1)) + wOut + legsHtml(outLegs.slice(1)) : legsHtml(outLegs);
   const backHtml = o.type==="split" ? legsHtml(backLegs.slice(0,1)) + wBack + legsHtml(backLegs.slice(1)) : legsHtml(backLegs);
-  const tickets = o.tickets ? `<div class="sub" style="margin-top:8px">${o.tickets.map(t=>`${t.label}: ${usd(t.price)}`).join(" · ")}</div>` : "";
+  const tickets = o.tickets ? `<div class="sub" style="margin-top:8px">${o.tickets.map(t=>`${t.label}: ${usd(t.price)}`).join(" · ")}</div>`
+    : o.type==="alt" ? `<div class="sub" style="margin-top:8px">Vuelo ${usd(o.flight_price)} + ${o.ground_label} ${usd(o.ground_usd)}</div>` : "";
   const links = (o.links||[]).map((u,i)=>`<a href="${u}" target="_blank" rel="noopener">${o.links.length>1?"Billete "+(i+1):"Ver en Google Flights"}</a>`).join(" · ");
   return `<div class="card"><b>${title}</b> — <span class="kpi"><b>${usd(o.price)}</b></span>
     <div class="sub">${o.dep} → ${o.ret}</div>
@@ -257,7 +258,7 @@ async function load(){
 
   const w = latest.winner, bs = latest.best_single, bp = latest.best_split;
   document.getElementById("winPrice").textContent = w ? usd(w.price) + " USD" : "—";
-  document.getElementById("winLabel").textContent = w ? (w.type==="split" ? `Ruta combinada vía ${w.hub}` : `Billete único · ${w.out.legs[0].airline}`) + ` · ${w.dep} → ${w.ret}` : "";
+  document.getElementById("winLabel").textContent = w ? (w.type==="split" ? `Ruta combinada vía ${w.hub}` : w.type==="alt" ? `${w.alt} + ${w.ground_label} · ${w.out.legs[0].airline}` : `Billete único · ${w.out.legs[0].airline}`) + ` · ${w.dep} → ${w.ret}` : "";
 
   const histMin = Math.min(...history.map(h=>h.winner_price).filter(Boolean));
   const isNewMin = history.length===1 || (w && w.price <= histMin && history.slice(0,-1).every(h=>!h.winner_price || h.winner_price > w.price));
@@ -278,7 +279,9 @@ async function load(){
   document.getElementById("kMinSub").textContent = minRun ? `${minRun.winner_label} · ${new Date(minRun.run_at).toLocaleDateString("es-AR")}` : "";
 
   document.getElementById("itins").innerHTML =
-    itinCard("Billete único", bs) + itinCard(bp ? `Combinada vía ${bp.hub}` : "Combinada", bp);
+    itinCard("Billete único", bs) +
+    (latest.trip.alternatives ? itinCard(latest.best_alt ? `${latest.best_alt.alt} + ${latest.best_alt.ground_label}` : "Destino alternativo", latest.best_alt) : "") +
+    itinCard(bp ? `Combinada vía ${bp.hub}` : "Combinada", bp);
 
   const tb = document.querySelector("#hubs tbody");
   tb.innerHTML = latest.split.map(o=>{

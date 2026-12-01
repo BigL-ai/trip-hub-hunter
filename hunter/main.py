@@ -33,8 +33,9 @@ def add_links(result, cfg):
     """Links de compra a Google Flights (uno por billete)."""
     t = cfg["trip"]
     o, d = t["origin"][0], t["destination"][0]
-    for opt in result["single"]["options"]:
-        opt["links"] = [gflights_link(o, d, opt["dep"], opt["ret"])]
+    # El link apunta al aeropuerto real de llegada (si el vuelo llega a DCA, buscar IAD no lo muestra).
+    for opt in result["single"]["options"] + result.get("alternatives", []):
+        opt["links"] = [gflights_link(o, opt["out"]["legs"][-1]["to"], opt["dep"], opt["ret"])]
     for opt in result["split"]:
         hub_air = opt["out"]["legs"][-2]["to"]  # aeropuerto donde aterriza el tramo largo
         out_short, back_short = opt["out"]["legs"][-1], opt["back"]["legs"][0]
@@ -56,7 +57,12 @@ def report(result, prev_best, cfg):
     route = f"{'/'.join(t['origin'])} 🔁 {'/'.join(t['destination'])}"
     if not w:
         return f"Monitoreo activo para {route}. Sin resultados hoy."
-    label = f"vía {w['hub']} (combinada)" if w["type"] == "split" else f"billete único ({w['out']['legs'][0]['airline']})"
+    if w["type"] == "split":
+        label = f"vía {w['hub']} (combinada)"
+    elif w["type"] == "alt":
+        label = f"{w['alt']} ({w['out']['legs'][0]['airline']}, vuelo ${w['flight_price']:.0f}) + {w['ground_label']} ${w['ground_usd']:.0f}"
+    else:
+        label = f"billete único ({w['out']['legs'][0]['airline']})"
     is_new_min = prev_best is None or w["price"] < prev_best
     if not is_new_min:
         return f"Monitoreo activo para {route}. Mejor opción actual: ${w['price']:.0f} USD {label} (con equipaje)."
@@ -124,10 +130,12 @@ def main():
         "google_level": insight and insight["level"],
         "run_at": now,
         "winner_price": w and w["price"],
-        "winner_label": w and (f"vía {w['hub']}" if w["type"] == "split" else "billete único"),
+        "winner_label": w and (f"vía {w['hub']}" if w["type"] == "split" else
+                               f"{w['alt']} + {w['ground_label']}" if w["type"] == "alt" else "billete único"),
         "single_price": bs and bs["price"],
         "split_price": bp and bp["price"],
         "split_hub": bp and bp["hub"],
+        "alt_price": result.get("best_alt") and result["best_alt"]["price"],
         "by_hub": {o["hub"]: o["price"] for o in result["split"]},
     })
 

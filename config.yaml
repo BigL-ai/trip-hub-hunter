@@ -12,6 +12,11 @@ trip:
   return_window: ["2027-04-03", "2027-04-04"]      # solo se aceptan vueltas dentro de esta ventana
   durations: [15, 16, 17]            # días entre salida y vuelta (se filtran por return_window)
   adults: 1
+  alternatives:                      # otra ciudad + traslado terrestre (se compara contra el destino principal)
+    NYC:
+      airports: [JFK, EWR, LGA]
+      ground_usd: 60                 # tren/micro NY ⇄ Washington, ida y vuelta (estimado de Luis, 1/12/2026)
+      ground_label: "tren/micro NY ⇄ Washington"
 
 baggage:
   checked_bags: 1                    # valija 23kg en bodega
