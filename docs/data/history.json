@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "signal": "yellow",
+  "google_level": null,
+  "run_at": "2026-12-01T10:34+00:00",
+  "winner_price": 944.0,
+  "winner_label": "billete único",
+  "single_price": 944.0,
+  "split_price": null,
+  "split_hub": null,
+  "by_hub": {}
+ }
+]
