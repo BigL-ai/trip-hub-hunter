@@ -9,5 +9,17 @@
   "split_price": null,
   "split_hub": null,
   "by_hub": {}
+ },
+ {
+  "signal": "red",
+  "google_level": "alto",
+  "run_at": "2026-12-02T08:37+00:00",
+  "winner_price": null,
+  "winner_label": null,
+  "single_price": null,
+  "split_price": null,
+  "split_hub": null,
+  "alt_price": null,
+  "by_hub": {}
  }
 ]
