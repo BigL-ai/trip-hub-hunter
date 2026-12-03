@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-02T08:37+00:00",
+ "run_at": "2026-12-03T13:14+00:00",
  "trip": {
   "name": "BUE ⇄ Washington — Semana Santa 2027",
   "origin": [
@@ -47,18 +47,19 @@
    ]
   }
  },
- "requests": 35,
- "report": "Monitoreo activo para EZE/AEP 🔁 IAD/DCA/BWI. Sin resultados hoy.\n\n🔴 Semáforo: ESPERAR — Sin precio hoy.\nFaltan 60 días para la fecha límite de compra (2027-01-31).",
+ "requests": 36,
+ "report": "Monitoreo activo para EZE/AEP 🔁 IAD/DCA/BWI. Mejor opción actual: $1229 USD billete único (CM) (con equipaje).\n\n🔴 Semáforo: ESPERAR — $1229 está 37% sobre el precio de reserva ($900). Google: ida a $592, rango típico $370–$485 → precio alto.\nFaltan 59 días para la fecha límite de compra (2027-01-31).",
  "buy": {
   "color": "red",
   "label": "ESPERAR",
   "reasons": [
-   "Sin precio hoy."
+   "$1229 está 37% sobre el precio de reserva ($900).",
+   "Google: ida a $592, rango típico $370–$485 → precio alto."
   ],
-  "price": null,
+  "price": 1229.0,
   "reserve": 900,
   "prev_min": 944.0,
-  "days_to_deadline": 60,
+  "days_to_deadline": 59,
   "deadline": "2027-01-31",
   "next_event": {
    "name": "Ofertas post-fiestas",
@@ -109,10 +110,6 @@
   "typical_high": 485,
   "level": "alto",
   "history": [
-   {
-    "date": "2026-10-02",
-    "price": 453
-   },
    {
     "date": "2026-10-03",
     "price": 453
@@ -356,6 +353,10 @@
    {
     "date": "2026-12-02",
     "price": 592
+   },
+   {
+    "date": "2026-12-03",
+    "price": 592
    }
   ]
  },
@@ -366,7 +367,7 @@
    {
     "dep": "2027-03-18",
     "ret": "2027-04-04",
-    "price": 906.0,
+    "price": 944.0,
     "days": 17
    },
    {
@@ -384,7 +385,7 @@
    {
     "dep": "2027-03-19",
     "ret": "2027-04-03",
-    "price": 1238.0,
+    "price": 1239.0,
     "days": 15
    }
   ],
@@ -392,7 +393,7 @@
    {
     "dep": "2027-03-19",
     "ret": "2027-04-03",
-    "price": 1238.0,
+    "price": 1239.0,
     "days": 15
    },
    {
@@ -410,11 +411,74 @@
    {
     "dep": "2027-03-18",
     "ret": "2027-04-04",
-    "price": 906.0,
+    "price": 944.0,
     "days": 17
    }
   ],
-  "options": [],
+  "options": [
+   {
+    "type": "single",
+    "dep": "2027-03-18",
+    "ret": "2027-04-04",
+    "price": 1229.0,
+    "out": {
+     "legs": [
+      {
+       "airline": "CM",
+       "flight": "CM364",
+       "from": "EZE",
+       "to": "PTY",
+       "dep": "2027-03-18T09:04",
+       "arr": "2027-03-18T14:25"
+      },
+      {
+       "airline": "CM",
+       "flight": "CM448",
+       "from": "PTY",
+       "to": "IAD",
+       "dep": "2027-03-18T18:53",
+       "arr": "2027-03-19T00:41"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 997,
+     "layovers_min": [
+      268
+     ],
+     "self_transfer": false
+    },
+    "back": {
+     "legs": [
+      {
+       "airline": "CM",
+       "flight": "CM271",
+       "from": "IAD",
+       "to": "PTY",
+       "dep": "2027-04-04T23:57",
+       "arr": "2027-04-05T04:01"
+      },
+      {
+       "airline": "CM",
+       "flight": "CM256",
+       "from": "PTY",
+       "to": "EZE",
+       "dep": "2027-04-05T05:50",
+       "arr": "2027-04-05T15:00"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 843,
+     "layovers_min": [
+      109
+     ],
+     "self_transfer": false
+    },
+    "calendar_price": 944.0,
+    "links": [
+     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-18+returning+2027-04-04&curr=USD"
+    ]
+   }
+  ],
   "insight": {
    "route": "EZE/AEP → IAD/DCA/BWI",
    "date": "2027-03-18",
@@ -423,10 +487,6 @@
    "typical_high": 485,
    "level": "alto",
    "history": [
-    {
-     "date": "2026-10-02",
-     "price": 453
-    },
     {
      "date": "2026-10-03",
      "price": 453
@@ -670,6 +730,10 @@
     {
      "date": "2026-12-02",
      "price": 592
+    },
+    {
+     "date": "2026-12-03",
+     "price": 592
     }
    ]
   }
@@ -678,9 +742,131 @@
  "hub_status": {
   "MIA": "error"
  },
- "best_single": null,
+ "best_single": {
+  "type": "single",
+  "dep": "2027-03-18",
+  "ret": "2027-04-04",
+  "price": 1229.0,
+  "out": {
+   "legs": [
+    {
+     "airline": "CM",
+     "flight": "CM364",
+     "from": "EZE",
+     "to": "PTY",
+     "dep": "2027-03-18T09:04",
+     "arr": "2027-03-18T14:25"
+    },
+    {
+     "airline": "CM",
+     "flight": "CM448",
+     "from": "PTY",
+     "to": "IAD",
+     "dep": "2027-03-18T18:53",
+     "arr": "2027-03-19T00:41"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 997,
+   "layovers_min": [
+    268
+   ],
+   "self_transfer": false
+  },
+  "back": {
+   "legs": [
+    {
+     "airline": "CM",
+     "flight": "CM271",
+     "from": "IAD",
+     "to": "PTY",
+     "dep": "2027-04-04T23:57",
+     "arr": "2027-04-05T04:01"
+    },
+    {
+     "airline": "CM",
+     "flight": "CM256",
+     "from": "PTY",
+     "to": "EZE",
+     "dep": "2027-04-05T05:50",
+     "arr": "2027-04-05T15:00"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 843,
+   "layovers_min": [
+    109
+   ],
+   "self_transfer": false
+  },
+  "calendar_price": 944.0,
+  "links": [
+   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-18+returning+2027-04-04&curr=USD"
+  ]
+ },
  "best_split": null,
  "split_saving": null,
  "split_threshold": 150,
- "winner": null
+ "winner": {
+  "type": "single",
+  "dep": "2027-03-18",
+  "ret": "2027-04-04",
+  "price": 1229.0,
+  "out": {
+   "legs": [
+    {
+     "airline": "CM",
+     "flight": "CM364",
+     "from": "EZE",
+     "to": "PTY",
+     "dep": "2027-03-18T09:04",
+     "arr": "2027-03-18T14:25"
+    },
+    {
+     "airline": "CM",
+     "flight": "CM448",
+     "from": "PTY",
+     "to": "IAD",
+     "dep": "2027-03-18T18:53",
+     "arr": "2027-03-19T00:41"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 997,
+   "layovers_min": [
+    268
+   ],
+   "self_transfer": false
+  },
+  "back": {
+   "legs": [
+    {
+     "airline": "CM",
+     "flight": "CM271",
+     "from": "IAD",
+     "to": "PTY",
+     "dep": "2027-04-04T23:57",
+     "arr": "2027-04-05T04:01"
+    },
+    {
+     "airline": "CM",
+     "flight": "CM256",
+     "from": "PTY",
+     "to": "EZE",
+     "dep": "2027-04-05T05:50",
+     "arr": "2027-04-05T15:00"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 843,
+   "layovers_min": [
+    109
+   ],
+   "self_transfer": false
+  },
+  "calendar_price": 944.0,
+  "links": [
+   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-18+returning+2027-04-04&curr=USD"
+  ]
+ }
 }
