@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-04T19:40+00:00",
+ "run_at": "2026-12-05T19:12+00:00",
  "trip": {
   "name": "BUE ⇄ Washington — Semana Santa 2027",
   "origin": [
@@ -47,19 +47,19 @@
    ]
   }
  },
- "requests": 30,
- "report": "Monitoreo activo para EZE/AEP 🔁 IAD/DCA/BWI. Mejor opción actual: $1085 USD billete único (CM) (con equipaje).\n\n🔴 Semáforo: ESPERAR — $1085 está 21% sobre el precio de reserva ($900). Google: ida a $592, rango típico $365–$485 → precio alto.\nFaltan 58 días para la fecha límite de compra (2027-01-31).",
+ "requests": 34,
+ "report": "Monitoreo activo para EZE/AEP 🔁 IAD/DCA/BWI. Mejor opción actual: $1221 USD NYC (DM, vuelo $1161) + tren/micro NY ⇄ Washington $60 (con equipaje).\n\n🔴 Semáforo: ESPERAR — $1221 está 36% sobre el precio de reserva ($900). Google: ida a $592, rango típico $365–$485 → precio alto.\nFaltan 57 días para la fecha límite de compra (2027-01-31).",
  "buy": {
   "color": "red",
   "label": "ESPERAR",
   "reasons": [
-   "$1085 está 21% sobre el precio de reserva ($900).",
+   "$1221 está 36% sobre el precio de reserva ($900).",
    "Google: ida a $592, rango típico $365–$485 → precio alto."
   ],
-  "price": 1085.0,
+  "price": 1221.0,
   "reserve": 900,
   "prev_min": 944.0,
-  "days_to_deadline": 58,
+  "days_to_deadline": 57,
   "deadline": "2027-01-31",
   "next_event": {
    "name": "Ofertas post-fiestas",
@@ -110,10 +110,6 @@
   "typical_high": 485,
   "level": "alto",
   "history": [
-   {
-    "date": "2026-10-05",
-    "price": 531
-   },
    {
     "date": "2026-10-06",
     "price": 547
@@ -353,6 +349,10 @@
    {
     "date": "2026-12-04",
     "price": 592
+   },
+   {
+    "date": "2026-12-05",
+    "price": 592
    }
   ]
  },
@@ -361,20 +361,20 @@
    "type": "alt",
    "dep": "2027-03-18",
    "ret": "2027-04-04",
-   "price": 1181.0,
+   "price": 1221.0,
    "out": {
     "legs": [
      {
       "airline": "DM",
-      "flight": "DM6265",
+      "flight": "DM6267",
       "from": "EZE",
       "to": "PUJ",
-      "dep": "2027-03-18T10:35",
-      "arr": "2027-03-18T17:30"
+      "dep": "2027-03-18T07:35",
+      "arr": "2027-03-18T14:30"
      },
      {
       "airline": "DM",
-      "flight": "DM5382",
+      "flight": "DM5370",
       "from": "PUJ",
       "to": "EWR",
       "dep": "2027-03-18T19:10",
@@ -382,9 +382,9 @@
      }
     ],
     "stops": 1,
-    "duration_min": 835,
+    "duration_min": 1015,
     "layovers_min": [
-     100
+     280
     ],
     "self_transfer": false
    },
@@ -414,9 +414,9 @@
     ],
     "self_transfer": false
    },
-   "calendar_price": 1209.0,
+   "calendar_price": 1304.0,
    "alt": "NYC",
-   "flight_price": 1121.0,
+   "flight_price": 1161.0,
    "ground_usd": 60,
    "ground_label": "tren/micro NY ⇄ Washington",
    "links": [
@@ -428,20 +428,20 @@
   "type": "alt",
   "dep": "2027-03-18",
   "ret": "2027-04-04",
-  "price": 1181.0,
+  "price": 1221.0,
   "out": {
    "legs": [
     {
      "airline": "DM",
-     "flight": "DM6265",
+     "flight": "DM6267",
      "from": "EZE",
      "to": "PUJ",
-     "dep": "2027-03-18T10:35",
-     "arr": "2027-03-18T17:30"
+     "dep": "2027-03-18T07:35",
+     "arr": "2027-03-18T14:30"
     },
     {
      "airline": "DM",
-     "flight": "DM5382",
+     "flight": "DM5370",
      "from": "PUJ",
      "to": "EWR",
      "dep": "2027-03-18T19:10",
@@ -449,9 +449,9 @@
     }
    ],
    "stops": 1,
-   "duration_min": 835,
+   "duration_min": 1015,
    "layovers_min": [
-    100
+    280
    ],
    "self_transfer": false
   },
@@ -481,9 +481,9 @@
    ],
    "self_transfer": false
   },
-  "calendar_price": 1209.0,
+  "calendar_price": 1304.0,
   "alt": "NYC",
-  "flight_price": 1121.0,
+  "flight_price": 1161.0,
   "ground_usd": 60,
   "ground_label": "tren/micro NY ⇄ Washington",
   "links": [
@@ -507,13 +507,13 @@
    {
     "dep": "2027-03-19",
     "ret": "2027-04-04",
-    "price": 1603.0,
+    "price": 1347.0,
     "days": 16
    },
    {
     "dep": "2027-03-19",
     "ret": "2027-04-03",
-    "price": 1761.0,
+    "price": 1644.0,
     "days": 15
    }
   ],
@@ -521,7 +521,7 @@
    {
     "dep": "2027-03-19",
     "ret": "2027-04-03",
-    "price": 1761.0,
+    "price": 1644.0,
     "days": 15
    },
    {
@@ -533,7 +533,7 @@
    {
     "dep": "2027-03-19",
     "ret": "2027-04-04",
-    "price": 1603.0,
+    "price": 1347.0,
     "days": 16
    },
    {
@@ -547,155 +547,93 @@
    {
     "type": "single",
     "dep": "2027-03-18",
-    "ret": "2027-04-04",
-    "price": 1085.0,
-    "out": {
-     "legs": [
-      {
-       "airline": "CM",
-       "flight": "CM653",
-       "from": "EZE",
-       "to": "PTY",
-       "dep": "2027-03-18T10:45",
-       "arr": "2027-03-18T16:09"
-      },
-      {
-       "airline": "CM",
-       "flight": "CM448",
-       "from": "PTY",
-       "to": "IAD",
-       "dep": "2027-03-18T18:53",
-       "arr": "2027-03-19T00:41"
-      }
-     ],
-     "stops": 1,
-     "duration_min": 896,
-     "layovers_min": [
-      164
-     ],
-     "self_transfer": false
-    },
-    "back": {
-     "legs": [
-      {
-       "airline": "CM",
-       "flight": "CM271",
-       "from": "IAD",
-       "to": "PTY",
-       "dep": "2027-04-04T23:57",
-       "arr": "2027-04-05T04:01"
-      },
-      {
-       "airline": "CM",
-       "flight": "CM256",
-       "from": "PTY",
-       "to": "EZE",
-       "dep": "2027-04-05T05:50",
-       "arr": "2027-04-05T15:00"
-      }
-     ],
-     "stops": 1,
-     "duration_min": 843,
-     "layovers_min": [
-      109
-     ],
-     "self_transfer": false
-    },
-    "calendar_price": 944.0,
-    "links": [
-     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-18+returning+2027-04-04&curr=USD"
-    ]
-   },
-   {
-    "type": "single",
-    "dep": "2027-03-18",
     "ret": "2027-04-03",
-    "price": 1442.0,
+    "price": 1538.0,
     "out": {
      "legs": [
       {
-       "airline": "CM",
-       "flight": "CM364",
+       "airline": "DL",
+       "flight": "DL110",
        "from": "EZE",
-       "to": "PTY",
-       "dep": "2027-03-18T09:04",
-       "arr": "2027-03-18T14:25"
+       "to": "ATL",
+       "dep": "2027-03-18T21:30",
+       "arr": "2027-03-19T06:47"
       },
       {
-       "airline": "CM",
-       "flight": "CM448",
-       "from": "PTY",
-       "to": "IAD",
-       "dep": "2027-03-18T18:53",
-       "arr": "2027-03-19T00:41"
+       "airline": "DL",
+       "flight": "DL801",
+       "from": "ATL",
+       "to": "BWI",
+       "dep": "2027-03-19T09:00",
+       "arr": "2027-03-19T10:47"
       }
      ],
      "stops": 1,
-     "duration_min": 997,
+     "duration_min": 857,
      "layovers_min": [
-      268
+      133
      ],
      "self_transfer": false
     },
     "back": {
      "legs": [
       {
-       "airline": "CM",
-       "flight": "CM403",
-       "from": "IAD",
-       "to": "PTY",
-       "dep": "2027-04-03T02:14",
-       "arr": "2027-04-03T06:03"
+       "airline": "DL",
+       "flight": "DL2059",
+       "from": "BWI",
+       "to": "ATL",
+       "dep": "2027-04-03T14:20",
+       "arr": "2027-04-03T16:21"
       },
       {
-       "airline": "CM",
-       "flight": "CM219",
-       "from": "PTY",
+       "airline": "DL",
+       "flight": "DL101",
+       "from": "ATL",
        "to": "EZE",
-       "dep": "2027-04-03T12:25",
-       "arr": "2027-04-03T21:38"
+       "dep": "2027-04-03T22:55",
+       "arr": "2027-04-04T09:45"
       }
      ],
      "stops": 1,
-     "duration_min": 1104,
+     "duration_min": 1105,
      "layovers_min": [
-      382
+      394
      ],
      "self_transfer": false
     },
     "calendar_price": 962.0,
     "links": [
-     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-18+returning+2027-04-03&curr=USD"
+     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+BWI+on+2027-03-18+returning+2027-04-03&curr=USD"
     ]
    },
    {
     "type": "single",
     "dep": "2027-03-19",
     "ret": "2027-04-04",
-    "price": 1725.0,
+    "price": 1874.0,
     "out": {
      "legs": [
       {
        "airline": "CM",
-       "flight": "CM653",
+       "flight": "CM168",
        "from": "EZE",
        "to": "PTY",
-       "dep": "2027-03-19T10:45",
-       "arr": "2027-03-19T16:09"
+       "dep": "2027-03-19T00:52",
+       "arr": "2027-03-19T06:09"
       },
       {
        "airline": "CM",
-       "flight": "CM404",
+       "flight": "CM708",
        "from": "PTY",
-       "to": "IAD",
-       "dep": "2027-03-19T23:24",
-       "arr": "2027-03-20T05:12"
+       "to": "BWI",
+       "dep": "2027-03-19T09:38",
+       "arr": "2027-03-19T15:30"
       }
      ],
      "stops": 1,
-     "duration_min": 1167,
+     "duration_min": 938,
      "layovers_min": [
-      435
+      209
      ],
      "self_transfer": false
     },
@@ -703,93 +641,31 @@
      "legs": [
       {
        "airline": "CM",
-       "flight": "CM271",
-       "from": "IAD",
+       "flight": "CM709",
+       "from": "BWI",
        "to": "PTY",
-       "dep": "2027-04-04T23:57",
-       "arr": "2027-04-05T04:01"
+       "dep": "2027-04-04T16:57",
+       "arr": "2027-04-04T20:53"
       },
       {
        "airline": "CM",
-       "flight": "CM256",
+       "flight": "CM367",
        "from": "PTY",
        "to": "EZE",
-       "dep": "2027-04-05T05:50",
-       "arr": "2027-04-05T15:00"
+       "dep": "2027-04-04T22:30",
+       "arr": "2027-04-05T07:40"
       }
      ],
      "stops": 1,
-     "duration_min": 843,
+     "duration_min": 823,
      "layovers_min": [
-      109
+      97
      ],
      "self_transfer": false
     },
-    "calendar_price": 1603.0,
+    "calendar_price": 1347.0,
     "links": [
-     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-19+returning+2027-04-04&curr=USD"
-    ]
-   },
-   {
-    "type": "single",
-    "dep": "2027-03-19",
-    "ret": "2027-04-03",
-    "price": 2082.0,
-    "out": {
-     "legs": [
-      {
-       "airline": "CM",
-       "flight": "CM653",
-       "from": "EZE",
-       "to": "PTY",
-       "dep": "2027-03-19T10:45",
-       "arr": "2027-03-19T16:09"
-      },
-      {
-       "airline": "CM",
-       "flight": "CM404",
-       "from": "PTY",
-       "to": "IAD",
-       "dep": "2027-03-19T23:24",
-       "arr": "2027-03-20T05:12"
-      }
-     ],
-     "stops": 1,
-     "duration_min": 1167,
-     "layovers_min": [
-      435
-     ],
-     "self_transfer": false
-    },
-    "back": {
-     "legs": [
-      {
-       "airline": "CM",
-       "flight": "CM403",
-       "from": "IAD",
-       "to": "PTY",
-       "dep": "2027-04-03T02:14",
-       "arr": "2027-04-03T06:03"
-      },
-      {
-       "airline": "CM",
-       "flight": "CM219",
-       "from": "PTY",
-       "to": "EZE",
-       "dep": "2027-04-03T12:25",
-       "arr": "2027-04-03T21:38"
-      }
-     ],
-     "stops": 1,
-     "duration_min": 1104,
-     "layovers_min": [
-      382
-     ],
-     "self_transfer": false
-    },
-    "calendar_price": 1761.0,
-    "links": [
-     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-19+returning+2027-04-03&curr=USD"
+     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+BWI+on+2027-03-19+returning+2027-04-04&curr=USD"
     ]
    }
   ],
@@ -801,10 +677,6 @@
    "typical_high": 485,
    "level": "alto",
    "history": [
-    {
-     "date": "2026-10-05",
-     "price": 531
-    },
     {
      "date": "2026-10-06",
      "price": 547
@@ -1044,6 +916,10 @@
     {
      "date": "2026-12-04",
      "price": 592
+    },
+    {
+     "date": "2026-12-05",
+     "price": 592
     }
    ]
   }
@@ -1055,128 +931,132 @@
  "best_single": {
   "type": "single",
   "dep": "2027-03-18",
-  "ret": "2027-04-04",
-  "price": 1085.0,
+  "ret": "2027-04-03",
+  "price": 1538.0,
   "out": {
    "legs": [
     {
-     "airline": "CM",
-     "flight": "CM653",
+     "airline": "DL",
+     "flight": "DL110",
      "from": "EZE",
-     "to": "PTY",
-     "dep": "2027-03-18T10:45",
-     "arr": "2027-03-18T16:09"
+     "to": "ATL",
+     "dep": "2027-03-18T21:30",
+     "arr": "2027-03-19T06:47"
     },
     {
-     "airline": "CM",
-     "flight": "CM448",
-     "from": "PTY",
-     "to": "IAD",
-     "dep": "2027-03-18T18:53",
-     "arr": "2027-03-19T00:41"
+     "airline": "DL",
+     "flight": "DL801",
+     "from": "ATL",
+     "to": "BWI",
+     "dep": "2027-03-19T09:00",
+     "arr": "2027-03-19T10:47"
     }
    ],
    "stops": 1,
-   "duration_min": 896,
+   "duration_min": 857,
    "layovers_min": [
-    164
+    133
    ],
    "self_transfer": false
   },
   "back": {
    "legs": [
     {
-     "airline": "CM",
-     "flight": "CM271",
-     "from": "IAD",
-     "to": "PTY",
-     "dep": "2027-04-04T23:57",
-     "arr": "2027-04-05T04:01"
+     "airline": "DL",
+     "flight": "DL2059",
+     "from": "BWI",
+     "to": "ATL",
+     "dep": "2027-04-03T14:20",
+     "arr": "2027-04-03T16:21"
     },
     {
-     "airline": "CM",
-     "flight": "CM256",
-     "from": "PTY",
+     "airline": "DL",
+     "flight": "DL101",
+     "from": "ATL",
      "to": "EZE",
-     "dep": "2027-04-05T05:50",
-     "arr": "2027-04-05T15:00"
+     "dep": "2027-04-03T22:55",
+     "arr": "2027-04-04T09:45"
     }
    ],
    "stops": 1,
-   "duration_min": 843,
+   "duration_min": 1105,
    "layovers_min": [
-    109
+    394
    ],
    "self_transfer": false
   },
-  "calendar_price": 944.0,
+  "calendar_price": 962.0,
   "links": [
-   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-18+returning+2027-04-04&curr=USD"
+   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+BWI+on+2027-03-18+returning+2027-04-03&curr=USD"
   ]
  },
  "best_split": null,
  "split_saving": null,
  "split_threshold": 150,
  "winner": {
-  "type": "single",
+  "type": "alt",
   "dep": "2027-03-18",
   "ret": "2027-04-04",
-  "price": 1085.0,
+  "price": 1221.0,
   "out": {
    "legs": [
     {
-     "airline": "CM",
-     "flight": "CM653",
+     "airline": "DM",
+     "flight": "DM6267",
      "from": "EZE",
-     "to": "PTY",
-     "dep": "2027-03-18T10:45",
-     "arr": "2027-03-18T16:09"
+     "to": "PUJ",
+     "dep": "2027-03-18T07:35",
+     "arr": "2027-03-18T14:30"
     },
     {
-     "airline": "CM",
-     "flight": "CM448",
-     "from": "PTY",
-     "to": "IAD",
-     "dep": "2027-03-18T18:53",
-     "arr": "2027-03-19T00:41"
+     "airline": "DM",
+     "flight": "DM5370",
+     "from": "PUJ",
+     "to": "EWR",
+     "dep": "2027-03-18T19:10",
+     "arr": "2027-03-18T23:30"
     }
    ],
    "stops": 1,
-   "duration_min": 896,
+   "duration_min": 1015,
    "layovers_min": [
-    164
+    280
    ],
    "self_transfer": false
   },
   "back": {
    "legs": [
     {
-     "airline": "CM",
-     "flight": "CM271",
-     "from": "IAD",
-     "to": "PTY",
-     "dep": "2027-04-04T23:57",
-     "arr": "2027-04-05T04:01"
+     "airline": "DM",
+     "flight": "DM5311",
+     "from": "EWR",
+     "to": "PUJ",
+     "dep": "2027-04-04T12:00",
+     "arr": "2027-04-04T16:19"
     },
     {
-     "airline": "CM",
-     "flight": "CM256",
-     "from": "PTY",
+     "airline": "DM",
+     "flight": "DM6260",
+     "from": "PUJ",
      "to": "EZE",
-     "dep": "2027-04-05T05:50",
-     "arr": "2027-04-05T15:00"
+     "dep": "2027-04-04T18:45",
+     "arr": "2027-04-05T03:45"
     }
    ],
    "stops": 1,
-   "duration_min": 843,
+   "duration_min": 885,
    "layovers_min": [
-    109
+    146
    ],
    "self_transfer": false
   },
-  "calendar_price": 944.0,
+  "calendar_price": 1304.0,
+  "alt": "NYC",
+  "flight_price": 1161.0,
+  "ground_usd": 60,
+  "ground_label": "tren/micro NY ⇄ Washington",
   "links": [
-   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-18+returning+2027-04-04&curr=USD"
+   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+EWR+on+2027-03-18+returning+2027-04-04&curr=USD"
   ]
  }
 }
