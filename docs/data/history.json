@@ -57,5 +57,17 @@
   "split_hub": null,
   "alt_price": 1221.0,
   "by_hub": {}
+ },
+ {
+  "signal": "yellow",
+  "google_level": "alto",
+  "run_at": "2026-12-06T19:09+00:00",
+  "winner_price": 944.0,
+  "winner_label": "billete único",
+  "single_price": 944.0,
+  "split_price": null,
+  "split_hub": null,
+  "alt_price": 1221.0,
+  "by_hub": {}
  }
 ]
