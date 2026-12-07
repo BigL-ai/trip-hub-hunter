@@ -33,7 +33,7 @@ baggage:
 single_ticket:                       # Modalidad estándar
   max_stops: 1
   layover_min_minutes: 90            # 1h30
-  layover_max_minutes: 480           # 8h
+  layover_max_minutes: 300           # 5h (Luis 7/12: "8 hs es un día perdido", preferimos escala corta)
 
 split:                               # Modalidad combinada / hub-hopping
   min_saving_usd: 150                # umbral para que valga la pena billetes separados
@@ -67,9 +67,8 @@ purchase:
   observe_until: "2026-11-21"        # fase de observación (~37% de la ventana): solo se compra si toca el precio de reserva
   deadline: "2027-01-31"             # después de esta fecha: comprar lo mejor disponible
   reserve_prices:                    # "comprá si el precio total con valija es ≤ max_usd" (vale hasta la fecha 'until')
-    # Recalibrado 1/12/2026 para Semana Santa (hoy: mejor con 1 escala USD 944–979, Google "high")
-    - {until: "2027-01-15", max_usd: 900}
-    - {until: "2027-01-31", max_usd: 960}
+    # Luis 7/12: umbral USD 700 ("hay ofertas a 700"). Mercado 7/12 para 18/3→3/4 con escala ≤5h: ~USD 1.100 (Copa).
+    - {until: "2027-01-31", max_usd: 700}
   yellow_margin_pct: 5               # amarillo si el precio está a ≤5% del precio de reserva
   events:                            # picos de oferta: amarillo si faltan ≤7 días o están en curso
     - {name: "CyberMonday Argentina", from: "2026-11-02", to: "2026-11-04"}
