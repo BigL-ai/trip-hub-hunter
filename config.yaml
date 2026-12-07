@@ -7,9 +7,9 @@ trip:
   origin: [EZE, AEP]                 # aeropuertos de origen (se buscan juntos)
   destination: [IAD, DCA, BWI]       # aeropuertos de destino
   # Fechas reales (1/12/2026): 18/3 → 3/4, movibles solo si los feriados AR siguen adentro
-  # (24, 25 y 26/3 y 2/4). Combinaciones válidas: salida 18 o 19/3, vuelta 3 o 4/4.
+  # (24, 25 y 26/3 y 2/4). Combinaciones válidas: salida 18 o 19/3, vuelta sábado 3/4.
   departure_window: ["2027-03-18", "2027-03-19"]   # ventana para la fecha de SALIDA (máx 61 días)
-  return_window: ["2027-04-03", "2027-04-04"]      # solo se aceptan vueltas dentro de esta ventana
+  return_window: ["2027-04-03", "2027-04-03"]      # vuelta FIJA sáb 3/4 (Luis, 7/12: volver el 4/4 llegaba el lunes 5/4)
   durations: [15, 16, 17]            # días entre salida y vuelta (se filtran por return_window)
   adults: 1
   alternatives:                      # otra ciudad + traslado terrestre (se compara contra el destino principal)
