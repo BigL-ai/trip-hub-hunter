@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-08T22:21+00:00",
+ "run_at": "2026-12-10T01:23+00:00",
  "trip": {
   "name": "BUE ⇄ Washington — Semana Santa 2027",
   "origin": [
@@ -47,8 +47,8 @@
    ]
   }
  },
- "requests": 33,
- "report": "Monitoreo activo para EZE/AEP 🔁 IAD/DCA/BWI. Sin resultados hoy.\n\n🔴 Semáforo: ESPERAR — Sin precio hoy.\nFaltan 54 días para la fecha límite de compra (2027-01-31).",
+ "requests": 31,
+ "report": "Monitoreo activo para EZE/AEP 🔁 IAD/DCA/BWI. Sin resultados hoy.\n\n🔴 Semáforo: ESPERAR — Sin precio hoy.\nFaltan 52 días para la fecha límite de compra (2027-01-31).",
  "buy": {
   "color": "red",
   "label": "ESPERAR",
@@ -58,7 +58,7 @@
   "price": null,
   "reserve": 700,
   "prev_min": 944.0,
-  "days_to_deadline": 54,
+  "days_to_deadline": 52,
   "deadline": "2027-01-31",
   "next_event": {
    "name": "Ofertas post-fiestas",
@@ -102,13 +102,9 @@
   "date": "2027-03-18",
   "current": 592,
   "typical_low": 365,
-  "typical_high": 485,
+  "typical_high": 480,
   "level": "alto",
   "history": [
-   {
-    "date": "2026-10-09",
-    "price": 479
-   },
    {
     "date": "2026-10-10",
     "price": 480
@@ -348,6 +344,10 @@
    {
     "date": "2026-12-08",
     "price": 592
+   },
+   {
+    "date": "2026-12-09",
+    "price": 592
    }
   ]
  },
@@ -364,7 +364,7 @@
    {
     "dep": "2027-03-19",
     "ret": "2027-04-03",
-    "price": 1525.0,
+    "price": 1764.0,
     "days": 15
    }
   ],
@@ -372,7 +372,7 @@
    {
     "dep": "2027-03-19",
     "ret": "2027-04-03",
-    "price": 1525.0,
+    "price": 1764.0,
     "days": 15
    },
    {
@@ -388,13 +388,9 @@
    "date": "2027-03-18",
    "current": 592,
    "typical_low": 365,
-   "typical_high": 485,
+   "typical_high": 480,
    "level": "alto",
    "history": [
-    {
-     "date": "2026-10-09",
-     "price": 479
-    },
     {
      "date": "2026-10-10",
      "price": 480
@@ -633,6 +629,10 @@
     },
     {
      "date": "2026-12-08",
+     "price": 592
+    },
+    {
+     "date": "2026-12-09",
      "price": 592
     }
    ]
