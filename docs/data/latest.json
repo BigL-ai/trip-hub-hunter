@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-10T01:23+00:00",
+ "run_at": "2026-12-11T04:08+00:00",
  "trip": {
   "name": "BUE ⇄ Washington — Semana Santa 2027",
   "origin": [
@@ -48,17 +48,18 @@
   }
  },
  "requests": 31,
- "report": "Monitoreo activo para EZE/AEP 🔁 IAD/DCA/BWI. Sin resultados hoy.\n\n🔴 Semáforo: ESPERAR — Sin precio hoy.\nFaltan 52 días para la fecha límite de compra (2027-01-31).",
+ "report": "Monitoreo activo para EZE/AEP 🔁 IAD/DCA/BWI. Mejor opción actual: $1457 USD NYC (LA, vuelo $1397) + tren/micro NY ⇄ Washington $60 (con equipaje).\n\n🔴 Semáforo: ESPERAR — $1457 está 108% sobre el precio de reserva ($700). Google: ida a $592, rango típico $365–$480 → precio alto.\nFaltan 51 días para la fecha límite de compra (2027-01-31).",
  "buy": {
   "color": "red",
   "label": "ESPERAR",
   "reasons": [
-   "Sin precio hoy."
+   "$1457 está 108% sobre el precio de reserva ($700).",
+   "Google: ida a $592, rango típico $365–$480 → precio alto."
   ],
-  "price": null,
+  "price": 1457.0,
   "reserve": 700,
   "prev_min": 944.0,
-  "days_to_deadline": 52,
+  "days_to_deadline": 51,
   "deadline": "2027-01-31",
   "next_event": {
    "name": "Ofertas post-fiestas",
@@ -105,10 +106,6 @@
   "typical_high": 480,
   "level": "alto",
   "history": [
-   {
-    "date": "2026-10-10",
-    "price": 480
-   },
    {
     "date": "2026-10-11",
     "price": 479
@@ -348,11 +345,151 @@
    {
     "date": "2026-12-09",
     "price": 592
+   },
+   {
+    "date": "2026-12-10",
+    "price": 592
+   },
+   {
+    "date": "2026-12-11",
+    "price": 592
    }
   ]
  },
- "alternatives": [],
- "best_alt": null,
+ "alternatives": [
+  {
+   "type": "alt",
+   "dep": "2027-03-18",
+   "ret": "2027-04-03",
+   "price": 1457.0,
+   "out": {
+    "legs": [
+     {
+      "airline": "LA",
+      "flight": "LA454",
+      "from": "AEP",
+      "to": "SCL",
+      "dep": "2027-03-18T15:50",
+      "arr": "2027-03-18T18:06"
+     },
+     {
+      "airline": "LA",
+      "flight": "LA532",
+      "from": "SCL",
+      "to": "JFK",
+      "dep": "2027-03-18T22:50",
+      "arr": "2027-03-19T08:25"
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1055,
+    "layovers_min": [
+     284
+    ],
+    "self_transfer": false
+   },
+   "back": {
+    "legs": [
+     {
+      "airline": "LA",
+      "flight": "LA2469",
+      "from": "JFK",
+      "to": "LIM",
+      "dep": "2027-04-03T23:59",
+      "arr": "2027-04-04T06:55"
+     },
+     {
+      "airline": "LA",
+      "flight": "LA2380",
+      "from": "LIM",
+      "to": "AEP",
+      "dep": "2027-04-04T09:30",
+      "arr": "2027-04-04T16:00"
+     }
+    ],
+    "stops": 1,
+    "duration_min": 901,
+    "layovers_min": [
+     155
+    ],
+    "self_transfer": false
+   },
+   "calendar_price": 1381.0,
+   "alt": "NYC",
+   "flight_price": 1397.0,
+   "ground_usd": 60,
+   "ground_label": "tren/micro NY ⇄ Washington",
+   "links": [
+    "https://www.google.com/travel/flights?q=Flights+from+EZE+to+JFK+on+2027-03-18+returning+2027-04-03&curr=USD"
+   ]
+  }
+ ],
+ "best_alt": {
+  "type": "alt",
+  "dep": "2027-03-18",
+  "ret": "2027-04-03",
+  "price": 1457.0,
+  "out": {
+   "legs": [
+    {
+     "airline": "LA",
+     "flight": "LA454",
+     "from": "AEP",
+     "to": "SCL",
+     "dep": "2027-03-18T15:50",
+     "arr": "2027-03-18T18:06"
+    },
+    {
+     "airline": "LA",
+     "flight": "LA532",
+     "from": "SCL",
+     "to": "JFK",
+     "dep": "2027-03-18T22:50",
+     "arr": "2027-03-19T08:25"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 1055,
+   "layovers_min": [
+    284
+   ],
+   "self_transfer": false
+  },
+  "back": {
+   "legs": [
+    {
+     "airline": "LA",
+     "flight": "LA2469",
+     "from": "JFK",
+     "to": "LIM",
+     "dep": "2027-04-03T23:59",
+     "arr": "2027-04-04T06:55"
+    },
+    {
+     "airline": "LA",
+     "flight": "LA2380",
+     "from": "LIM",
+     "to": "AEP",
+     "dep": "2027-04-04T09:30",
+     "arr": "2027-04-04T16:00"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 901,
+   "layovers_min": [
+    155
+   ],
+   "self_transfer": false
+  },
+  "calendar_price": 1381.0,
+  "alt": "NYC",
+  "flight_price": 1397.0,
+  "ground_usd": 60,
+  "ground_label": "tren/micro NY ⇄ Washington",
+  "links": [
+   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+JFK+on+2027-03-18+returning+2027-04-03&curr=USD"
+  ]
+ },
  "single": {
   "date_pairs": [
    {
@@ -364,7 +501,7 @@
    {
     "dep": "2027-03-19",
     "ret": "2027-04-03",
-    "price": 1764.0,
+    "price": 1347.0,
     "days": 15
    }
   ],
@@ -372,7 +509,7 @@
    {
     "dep": "2027-03-19",
     "ret": "2027-04-03",
-    "price": 1764.0,
+    "price": 1347.0,
     "days": 15
    },
    {
@@ -382,7 +519,70 @@
     "days": 16
    }
   ],
-  "options": [],
+  "options": [
+   {
+    "type": "single",
+    "dep": "2027-03-18",
+    "ret": "2027-04-03",
+    "price": 1928.0,
+    "out": {
+     "legs": [
+      {
+       "airline": "DL",
+       "flight": "DL110",
+       "from": "EZE",
+       "to": "ATL",
+       "dep": "2027-03-18T21:30",
+       "arr": "2027-03-19T06:47"
+      },
+      {
+       "airline": "DL",
+       "flight": "DL1444",
+       "from": "ATL",
+       "to": "IAD",
+       "dep": "2027-03-19T09:55",
+       "arr": "2027-03-19T11:45"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 915,
+     "layovers_min": [
+      188
+     ],
+     "self_transfer": false
+    },
+    "back": {
+     "legs": [
+      {
+       "airline": "DL",
+       "flight": "DL1444",
+       "from": "IAD",
+       "to": "ATL",
+       "dep": "2027-04-03T18:30",
+       "arr": "2027-04-03T20:30"
+      },
+      {
+       "airline": "DL",
+       "flight": "DL101",
+       "from": "ATL",
+       "to": "EZE",
+       "dep": "2027-04-03T22:55",
+       "arr": "2027-04-04T09:45"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 855,
+     "layovers_min": [
+      145
+     ],
+     "self_transfer": false
+    },
+    "calendar_price": 962.0,
+    "links": [
+     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-18+returning+2027-04-03&curr=USD"
+    ]
+   }
+  ],
   "insight": {
    "route": "EZE/AEP → IAD/DCA/BWI",
    "date": "2027-03-18",
@@ -391,10 +591,6 @@
    "typical_high": 480,
    "level": "alto",
    "history": [
-    {
-     "date": "2026-10-10",
-     "price": 480
-    },
     {
      "date": "2026-10-11",
      "price": 479
@@ -634,6 +830,14 @@
     {
      "date": "2026-12-09",
      "price": 592
+    },
+    {
+     "date": "2026-12-10",
+     "price": 592
+    },
+    {
+     "date": "2026-12-11",
+     "price": 592
     }
    ]
   }
@@ -642,9 +846,135 @@
  "hub_status": {
   "MIA": "error"
  },
- "best_single": null,
+ "best_single": {
+  "type": "single",
+  "dep": "2027-03-18",
+  "ret": "2027-04-03",
+  "price": 1928.0,
+  "out": {
+   "legs": [
+    {
+     "airline": "DL",
+     "flight": "DL110",
+     "from": "EZE",
+     "to": "ATL",
+     "dep": "2027-03-18T21:30",
+     "arr": "2027-03-19T06:47"
+    },
+    {
+     "airline": "DL",
+     "flight": "DL1444",
+     "from": "ATL",
+     "to": "IAD",
+     "dep": "2027-03-19T09:55",
+     "arr": "2027-03-19T11:45"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 915,
+   "layovers_min": [
+    188
+   ],
+   "self_transfer": false
+  },
+  "back": {
+   "legs": [
+    {
+     "airline": "DL",
+     "flight": "DL1444",
+     "from": "IAD",
+     "to": "ATL",
+     "dep": "2027-04-03T18:30",
+     "arr": "2027-04-03T20:30"
+    },
+    {
+     "airline": "DL",
+     "flight": "DL101",
+     "from": "ATL",
+     "to": "EZE",
+     "dep": "2027-04-03T22:55",
+     "arr": "2027-04-04T09:45"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 855,
+   "layovers_min": [
+    145
+   ],
+   "self_transfer": false
+  },
+  "calendar_price": 962.0,
+  "links": [
+   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+IAD+on+2027-03-18+returning+2027-04-03&curr=USD"
+  ]
+ },
  "best_split": null,
  "split_saving": null,
  "split_threshold": 150,
- "winner": null
+ "winner": {
+  "type": "alt",
+  "dep": "2027-03-18",
+  "ret": "2027-04-03",
+  "price": 1457.0,
+  "out": {
+   "legs": [
+    {
+     "airline": "LA",
+     "flight": "LA454",
+     "from": "AEP",
+     "to": "SCL",
+     "dep": "2027-03-18T15:50",
+     "arr": "2027-03-18T18:06"
+    },
+    {
+     "airline": "LA",
+     "flight": "LA532",
+     "from": "SCL",
+     "to": "JFK",
+     "dep": "2027-03-18T22:50",
+     "arr": "2027-03-19T08:25"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 1055,
+   "layovers_min": [
+    284
+   ],
+   "self_transfer": false
+  },
+  "back": {
+   "legs": [
+    {
+     "airline": "LA",
+     "flight": "LA2469",
+     "from": "JFK",
+     "to": "LIM",
+     "dep": "2027-04-03T23:59",
+     "arr": "2027-04-04T06:55"
+    },
+    {
+     "airline": "LA",
+     "flight": "LA2380",
+     "from": "LIM",
+     "to": "AEP",
+     "dep": "2027-04-04T09:30",
+     "arr": "2027-04-04T16:00"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 901,
+   "layovers_min": [
+    155
+   ],
+   "self_transfer": false
+  },
+  "calendar_price": 1381.0,
+  "alt": "NYC",
+  "flight_price": 1397.0,
+  "ground_usd": 60,
+  "ground_label": "tren/micro NY ⇄ Washington",
+  "links": [
+   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+JFK+on+2027-03-18+returning+2027-04-03&curr=USD"
+  ]
+ }
 }
