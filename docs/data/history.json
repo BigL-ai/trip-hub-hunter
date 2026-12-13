@@ -105,5 +105,19 @@
   "split_hub": null,
   "alt_price": 1457.0,
   "by_hub": {}
+ },
+ {
+  "signal": "red",
+  "google_level": "alto",
+  "run_at": "2026-12-13T02:31+00:00",
+  "winner_price": 1388.0,
+  "winner_label": "NYC + tren/micro NY ⇄ Washington",
+  "single_price": 1465.0,
+  "split_price": 1458.0,
+  "split_hub": "MIA",
+  "alt_price": 1388.0,
+  "by_hub": {
+   "MIA": 1458.0
+  }
  }
 ]
