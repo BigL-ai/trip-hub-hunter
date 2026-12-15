@@ -119,5 +119,17 @@
   "by_hub": {
    "MIA": 1458.0
   }
+ },
+ {
+  "signal": "red",
+  "google_level": "alto",
+  "run_at": "2026-12-15T08:18+00:00",
+  "winner_price": 1470.0,
+  "winner_label": "billete único",
+  "single_price": 1470.0,
+  "split_price": null,
+  "split_hub": null,
+  "alt_price": 1980.0,
+  "by_hub": {}
  }
 ]
