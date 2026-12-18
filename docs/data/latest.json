@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-16T05:04+00:00",
+ "run_at": "2026-12-18T16:45+00:00",
  "trip": {
   "name": "BUE ⇄ Washington — Semana Santa 2027",
   "origin": [
@@ -47,18 +47,20 @@
    ]
   }
  },
- "requests": 29,
- "report": "Monitoreo activo para EZE/AEP 🔁 IAD/DCA/BWI. Sin resultados hoy.\n\n🔴 Semáforo: ESPERAR — Sin precio hoy.\nFaltan 46 días para la fecha límite de compra (2027-01-31).",
+ "requests": 32,
+ "report": "Monitoreo activo para EZE/AEP 🔁 IAD/DCA/BWI. Mejor opción actual: $1947 USD billete único (DL) (con equipaje).\n\n🔴 Semáforo: ESPERAR — $1947 está 178% sobre el precio de reserva ($700). Google: ida a $795, rango típico $365–$480 → precio alto. Período Fiestas: históricamente pocas ofertas.\nFaltan 44 días para la fecha límite de compra (2027-01-31).",
  "buy": {
   "color": "red",
   "label": "ESPERAR",
   "reasons": [
-   "Sin precio hoy."
+   "$1947 está 178% sobre el precio de reserva ($700).",
+   "Google: ida a $795, rango típico $365–$480 → precio alto.",
+   "Período Fiestas: históricamente pocas ofertas."
   ],
-  "price": null,
+  "price": 1947.0,
   "reserve": 700,
   "prev_min": 944.0,
-  "days_to_deadline": 46,
+  "days_to_deadline": 44,
   "deadline": "2027-01-31",
   "next_event": {
    "name": "Ofertas post-fiestas",
@@ -99,259 +101,255 @@
  },
  "insight": {
   "route": "EZE/AEP → IAD/DCA/BWI",
-  "date": "2027-03-18",
-  "current": 592,
+  "date": "2027-03-19",
+  "current": 795,
   "typical_low": 365,
   "typical_high": 480,
   "level": "alto",
   "history": [
    {
-    "date": "2026-10-16",
-    "price": 479
-   },
-   {
-    "date": "2026-10-17",
-    "price": 480
-   },
-   {
-    "date": "2026-10-18",
-    "price": 465
-   },
-   {
     "date": "2026-10-19",
-    "price": 464
+    "price": 565
    },
    {
     "date": "2026-10-20",
-    "price": 480
+    "price": 579
    },
    {
     "date": "2026-10-21",
-    "price": 480
+    "price": 580
    },
    {
     "date": "2026-10-22",
-    "price": 480
+    "price": 621
    },
    {
     "date": "2026-10-23",
-    "price": 478
+    "price": 583
    },
    {
     "date": "2026-10-24",
-    "price": 480
+    "price": 585
    },
    {
     "date": "2026-10-25",
-    "price": 479
+    "price": 624
    },
    {
     "date": "2026-10-26",
-    "price": 479
+    "price": 625
    },
    {
     "date": "2026-10-27",
-    "price": 479
+    "price": 617
    },
    {
     "date": "2026-10-28",
-    "price": 479
+    "price": 622
    },
    {
     "date": "2026-10-29",
-    "price": 479
+    "price": 620
    },
    {
     "date": "2026-10-30",
-    "price": 477
+    "price": 622
    },
    {
     "date": "2026-10-31",
-    "price": 480
+    "price": 626
    },
    {
     "date": "2026-11-01",
-    "price": 480
+    "price": 626
    },
    {
     "date": "2026-11-02",
-    "price": 479
+    "price": 623
    },
    {
     "date": "2026-11-03",
-    "price": 480
+    "price": 619
    },
    {
     "date": "2026-11-04",
-    "price": 505
+    "price": 619
    },
    {
     "date": "2026-11-05",
-    "price": 505
+    "price": 622
    },
    {
     "date": "2026-11-06",
-    "price": 506
+    "price": 658
    },
    {
     "date": "2026-11-07",
-    "price": 588
+    "price": 619
    },
    {
     "date": "2026-11-08",
-    "price": 588
+    "price": 619
    },
    {
     "date": "2026-11-09",
-    "price": 507
+    "price": 619
    },
    {
     "date": "2026-11-10",
-    "price": 560
+    "price": 618
    },
    {
     "date": "2026-11-11",
-    "price": 559
+    "price": 618
    },
    {
     "date": "2026-11-12",
-    "price": 560
+    "price": 619
    },
    {
     "date": "2026-11-13",
-    "price": 618
+    "price": 658
    },
    {
     "date": "2026-11-14",
-    "price": 618
+    "price": 657
    },
    {
     "date": "2026-11-15",
-    "price": 559
+    "price": 657
    },
    {
     "date": "2026-11-16",
-    "price": 507
+    "price": 657
    },
    {
     "date": "2026-11-17",
-    "price": 506
+    "price": 656
    },
    {
     "date": "2026-11-18",
-    "price": 506
+    "price": 657
    },
    {
     "date": "2026-11-19",
-    "price": 506
+    "price": 654
    },
    {
     "date": "2026-11-20",
-    "price": 506
+    "price": 654
    },
    {
     "date": "2026-11-21",
-    "price": 506
+    "price": 654
    },
    {
     "date": "2026-11-22",
-    "price": 560
+    "price": 660
    },
    {
     "date": "2026-11-23",
-    "price": 556
+    "price": 660
    },
    {
     "date": "2026-11-24",
-    "price": 560
+    "price": 655
    },
    {
     "date": "2026-11-25",
-    "price": 506
+    "price": 650
    },
    {
     "date": "2026-11-26",
-    "price": 506
+    "price": 652
    },
    {
     "date": "2026-11-27",
-    "price": 504
+    "price": 657
    },
    {
     "date": "2026-11-28",
-    "price": 506
+    "price": 752
    },
    {
     "date": "2026-11-29",
-    "price": 506
+    "price": 752
    },
    {
     "date": "2026-11-30",
-    "price": 592
+    "price": 752
    },
    {
     "date": "2026-12-01",
-    "price": 592
+    "price": 752
    },
    {
     "date": "2026-12-02",
-    "price": 591
+    "price": 867
    },
    {
     "date": "2026-12-03",
-    "price": 591
+    "price": 867
    },
    {
     "date": "2026-12-04",
-    "price": 592
+    "price": 908
    },
    {
     "date": "2026-12-05",
-    "price": 592
+    "price": 868
    },
    {
     "date": "2026-12-06",
-    "price": 592
+    "price": 868
    },
    {
     "date": "2026-12-07",
-    "price": 591
+    "price": 987
    },
    {
     "date": "2026-12-08",
-    "price": 592
+    "price": 988
    },
    {
     "date": "2026-12-09",
-    "price": 592
+    "price": 988
    },
    {
     "date": "2026-12-10",
-    "price": 592
+    "price": 754
    },
    {
     "date": "2026-12-11",
-    "price": 592
+    "price": 752
    },
    {
     "date": "2026-12-12",
-    "price": 592
+    "price": 752
    },
    {
     "date": "2026-12-13",
-    "price": 592
+    "price": 752
    },
    {
     "date": "2026-12-14",
-    "price": 590
+    "price": 750
    },
    {
     "date": "2026-12-15",
-    "price": 592
+    "price": 752
    },
    {
     "date": "2026-12-16",
-    "price": 592
+    "price": 832
+   },
+   {
+    "date": "2026-12-17",
+    "price": 797
+   },
+   {
+    "date": "2026-12-18",
+    "price": 795
    }
   ]
  },
@@ -359,12 +357,6 @@
  "best_alt": null,
  "single": {
   "date_pairs": [
-   {
-    "dep": "2027-03-18",
-    "ret": "2027-04-03",
-    "price": 962.0,
-    "days": 16
-   },
    {
     "dep": "2027-03-19",
     "ret": "2027-04-03",
@@ -378,270 +370,323 @@
     "ret": "2027-04-03",
     "price": 1202.0,
     "days": 15
-   },
-   {
-    "dep": "2027-03-18",
-    "ret": "2027-04-03",
-    "price": 962.0,
-    "days": 16
    }
   ],
-  "options": [],
+  "options": [
+   {
+    "type": "single",
+    "dep": "2027-03-19",
+    "ret": "2027-04-03",
+    "price": 1947.0,
+    "out": {
+     "legs": [
+      {
+       "airline": "DL",
+       "flight": "DL114",
+       "from": "EZE",
+       "to": "JFK",
+       "dep": "2027-03-19T20:05",
+       "arr": "2027-03-20T05:54"
+      },
+      {
+       "airline": "DL",
+       "flight": "DL5699",
+       "from": "JFK",
+       "to": "DCA",
+       "dep": "2027-03-20T08:45",
+       "arr": "2027-03-20T10:16"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 911,
+     "layovers_min": [
+      171
+     ],
+     "self_transfer": false
+    },
+    "back": {
+     "legs": [
+      {
+       "airline": "DL",
+       "flight": "DL850",
+       "from": "DCA",
+       "to": "ATL",
+       "dep": "2027-04-03T17:59",
+       "arr": "2027-04-03T20:01"
+      },
+      {
+       "airline": "DL",
+       "flight": "DL101",
+       "from": "ATL",
+       "to": "EZE",
+       "dep": "2027-04-03T22:55",
+       "arr": "2027-04-04T09:45"
+      }
+     ],
+     "stops": 1,
+     "duration_min": 886,
+     "layovers_min": [
+      174
+     ],
+     "self_transfer": false
+    },
+    "calendar_price": 1202.0,
+    "links": [
+     "https://www.google.com/travel/flights?q=Flights+from+EZE+to+DCA+on+2027-03-19+returning+2027-04-03&curr=USD"
+    ]
+   }
+  ],
   "insight": {
    "route": "EZE/AEP → IAD/DCA/BWI",
-   "date": "2027-03-18",
-   "current": 592,
+   "date": "2027-03-19",
+   "current": 795,
    "typical_low": 365,
    "typical_high": 480,
    "level": "alto",
    "history": [
     {
-     "date": "2026-10-16",
-     "price": 479
-    },
-    {
-     "date": "2026-10-17",
-     "price": 480
-    },
-    {
-     "date": "2026-10-18",
-     "price": 465
-    },
-    {
      "date": "2026-10-19",
-     "price": 464
+     "price": 565
     },
     {
      "date": "2026-10-20",
-     "price": 480
+     "price": 579
     },
     {
      "date": "2026-10-21",
-     "price": 480
+     "price": 580
     },
     {
      "date": "2026-10-22",
-     "price": 480
+     "price": 621
     },
     {
      "date": "2026-10-23",
-     "price": 478
+     "price": 583
     },
     {
      "date": "2026-10-24",
-     "price": 480
+     "price": 585
     },
     {
      "date": "2026-10-25",
-     "price": 479
+     "price": 624
     },
     {
      "date": "2026-10-26",
-     "price": 479
+     "price": 625
     },
     {
      "date": "2026-10-27",
-     "price": 479
+     "price": 617
     },
     {
      "date": "2026-10-28",
-     "price": 479
+     "price": 622
     },
     {
      "date": "2026-10-29",
-     "price": 479
+     "price": 620
     },
     {
      "date": "2026-10-30",
-     "price": 477
+     "price": 622
     },
     {
      "date": "2026-10-31",
-     "price": 480
+     "price": 626
     },
     {
      "date": "2026-11-01",
-     "price": 480
+     "price": 626
     },
     {
      "date": "2026-11-02",
-     "price": 479
+     "price": 623
     },
     {
      "date": "2026-11-03",
-     "price": 480
+     "price": 619
     },
     {
      "date": "2026-11-04",
-     "price": 505
+     "price": 619
     },
     {
      "date": "2026-11-05",
-     "price": 505
+     "price": 622
     },
     {
      "date": "2026-11-06",
-     "price": 506
+     "price": 658
     },
     {
      "date": "2026-11-07",
-     "price": 588
+     "price": 619
     },
     {
      "date": "2026-11-08",
-     "price": 588
+     "price": 619
     },
     {
      "date": "2026-11-09",
-     "price": 507
+     "price": 619
     },
     {
      "date": "2026-11-10",
-     "price": 560
+     "price": 618
     },
     {
      "date": "2026-11-11",
-     "price": 559
+     "price": 618
     },
     {
      "date": "2026-11-12",
-     "price": 560
+     "price": 619
     },
     {
      "date": "2026-11-13",
-     "price": 618
+     "price": 658
     },
     {
      "date": "2026-11-14",
-     "price": 618
+     "price": 657
     },
     {
      "date": "2026-11-15",
-     "price": 559
+     "price": 657
     },
     {
      "date": "2026-11-16",
-     "price": 507
+     "price": 657
     },
     {
      "date": "2026-11-17",
-     "price": 506
+     "price": 656
     },
     {
      "date": "2026-11-18",
-     "price": 506
+     "price": 657
     },
     {
      "date": "2026-11-19",
-     "price": 506
+     "price": 654
     },
     {
      "date": "2026-11-20",
-     "price": 506
+     "price": 654
     },
     {
      "date": "2026-11-21",
-     "price": 506
+     "price": 654
     },
     {
      "date": "2026-11-22",
-     "price": 560
+     "price": 660
     },
     {
      "date": "2026-11-23",
-     "price": 556
+     "price": 660
     },
     {
      "date": "2026-11-24",
-     "price": 560
+     "price": 655
     },
     {
      "date": "2026-11-25",
-     "price": 506
+     "price": 650
     },
     {
      "date": "2026-11-26",
-     "price": 506
+     "price": 652
     },
     {
      "date": "2026-11-27",
-     "price": 504
+     "price": 657
     },
     {
      "date": "2026-11-28",
-     "price": 506
+     "price": 752
     },
     {
      "date": "2026-11-29",
-     "price": 506
+     "price": 752
     },
     {
      "date": "2026-11-30",
-     "price": 592
+     "price": 752
     },
     {
      "date": "2026-12-01",
-     "price": 592
+     "price": 752
     },
     {
      "date": "2026-12-02",
-     "price": 591
+     "price": 867
     },
     {
      "date": "2026-12-03",
-     "price": 591
+     "price": 867
     },
     {
      "date": "2026-12-04",
-     "price": 592
+     "price": 908
     },
     {
      "date": "2026-12-05",
-     "price": 592
+     "price": 868
     },
     {
      "date": "2026-12-06",
-     "price": 592
+     "price": 868
     },
     {
      "date": "2026-12-07",
-     "price": 591
+     "price": 987
     },
     {
      "date": "2026-12-08",
-     "price": 592
+     "price": 988
     },
     {
      "date": "2026-12-09",
-     "price": 592
+     "price": 988
     },
     {
      "date": "2026-12-10",
-     "price": 592
+     "price": 754
     },
     {
      "date": "2026-12-11",
-     "price": 592
+     "price": 752
     },
     {
      "date": "2026-12-12",
-     "price": 592
+     "price": 752
     },
     {
      "date": "2026-12-13",
-     "price": 592
+     "price": 752
     },
     {
      "date": "2026-12-14",
-     "price": 590
+     "price": 750
     },
     {
      "date": "2026-12-15",
-     "price": 592
+     "price": 752
     },
     {
      "date": "2026-12-16",
-     "price": 592
+     "price": 832
+    },
+    {
+     "date": "2026-12-17",
+     "price": 797
+    },
+    {
+     "date": "2026-12-18",
+     "price": 795
     }
    ]
   }
@@ -650,9 +695,131 @@
  "hub_status": {
   "MIA": "error"
  },
- "best_single": null,
+ "best_single": {
+  "type": "single",
+  "dep": "2027-03-19",
+  "ret": "2027-04-03",
+  "price": 1947.0,
+  "out": {
+   "legs": [
+    {
+     "airline": "DL",
+     "flight": "DL114",
+     "from": "EZE",
+     "to": "JFK",
+     "dep": "2027-03-19T20:05",
+     "arr": "2027-03-20T05:54"
+    },
+    {
+     "airline": "DL",
+     "flight": "DL5699",
+     "from": "JFK",
+     "to": "DCA",
+     "dep": "2027-03-20T08:45",
+     "arr": "2027-03-20T10:16"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 911,
+   "layovers_min": [
+    171
+   ],
+   "self_transfer": false
+  },
+  "back": {
+   "legs": [
+    {
+     "airline": "DL",
+     "flight": "DL850",
+     "from": "DCA",
+     "to": "ATL",
+     "dep": "2027-04-03T17:59",
+     "arr": "2027-04-03T20:01"
+    },
+    {
+     "airline": "DL",
+     "flight": "DL101",
+     "from": "ATL",
+     "to": "EZE",
+     "dep": "2027-04-03T22:55",
+     "arr": "2027-04-04T09:45"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 886,
+   "layovers_min": [
+    174
+   ],
+   "self_transfer": false
+  },
+  "calendar_price": 1202.0,
+  "links": [
+   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+DCA+on+2027-03-19+returning+2027-04-03&curr=USD"
+  ]
+ },
  "best_split": null,
  "split_saving": null,
  "split_threshold": 150,
- "winner": null
+ "winner": {
+  "type": "single",
+  "dep": "2027-03-19",
+  "ret": "2027-04-03",
+  "price": 1947.0,
+  "out": {
+   "legs": [
+    {
+     "airline": "DL",
+     "flight": "DL114",
+     "from": "EZE",
+     "to": "JFK",
+     "dep": "2027-03-19T20:05",
+     "arr": "2027-03-20T05:54"
+    },
+    {
+     "airline": "DL",
+     "flight": "DL5699",
+     "from": "JFK",
+     "to": "DCA",
+     "dep": "2027-03-20T08:45",
+     "arr": "2027-03-20T10:16"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 911,
+   "layovers_min": [
+    171
+   ],
+   "self_transfer": false
+  },
+  "back": {
+   "legs": [
+    {
+     "airline": "DL",
+     "flight": "DL850",
+     "from": "DCA",
+     "to": "ATL",
+     "dep": "2027-04-03T17:59",
+     "arr": "2027-04-03T20:01"
+    },
+    {
+     "airline": "DL",
+     "flight": "DL101",
+     "from": "ATL",
+     "to": "EZE",
+     "dep": "2027-04-03T22:55",
+     "arr": "2027-04-04T09:45"
+    }
+   ],
+   "stops": 1,
+   "duration_min": 886,
+   "layovers_min": [
+    174
+   ],
+   "self_transfer": false
+  },
+  "calendar_price": 1202.0,
+  "links": [
+   "https://www.google.com/travel/flights?q=Flights+from+EZE+to+DCA+on+2027-03-19+returning+2027-04-03&curr=USD"
+  ]
+ }
 }
